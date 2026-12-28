@@ -1,18 +1,5 @@
 [
   {
-    "id": "2026-09-01-ek-6b8a9f965",
-    "city": "Doha",
-    "date": "1 Eylül 2026",
-    "start_date": "2026-09-01",
-    "end_date": "2026-09-01",
-    "parties": "Katar–Ürdün | Muhammed bin Abdurrahman Al Sani–Eymen Safedi",
-    "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
-    "kind": "İkili",
-    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/09/01/prime-minister-and-minister-of-foreign-affairs-meets-jordan%27s-deputy-pm-and-minister-of-foreign-affairs",
-    "lat": 25.2854,
-    "lon": 51.531
-  },
-  {
     "id": "2026-09-01-ek-23c20c32a",
     "city": "Bişkek",
     "date": "1 Eylül 2026",
@@ -24,6 +11,19 @@
     "source": "https://president.az/en/articles/view/73409/print",
     "lat": 42.8746,
     "lon": 74.5698
+  },
+  {
+    "id": "2026-09-01-ek-6b8a9f965",
+    "city": "Doha",
+    "date": "1 Eylül 2026",
+    "start_date": "2026-09-01",
+    "end_date": "2026-09-01",
+    "parties": "Katar–Ürdün | Muhammed bin Abdurrahman Al Sani–Eymen Safedi",
+    "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/09/01/prime-minister-and-minister-of-foreign-affairs-meets-jordan%27s-deputy-pm-and-minister-of-foreign-affairs",
+    "lat": 25.2854,
+    "lon": 51.531
   },
   {
     "id": "2026-09-01-ek-1fbe93d61",
@@ -78,6 +78,19 @@
     "lon": -74.006
   },
   {
+    "id": "2026-09-23-ek-575f45cd9",
+    "city": "New York",
+    "date": "23 Eylül 2026",
+    "start_date": "2026-09-23",
+    "end_date": "2026-09-23",
+    "parties": "Ermenistan–Kazakistan | Ararat Mirzoyan–Muhtar Tileuberdi",
+    "topic": "BM Genel Kurulu marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://www.mfa.am/en/press-releases/2026/09/23/Mirzoyan_Tileuberdi/14121",
+    "lat": 40.7128,
+    "lon": -74.006
+  },
+  {
     "id": "2026-09-23-ek-3a42cb309",
     "city": "New York",
     "date": "23 Eylül 2026",
@@ -126,19 +139,6 @@
     "topic": "Hava savunması ve kış yardımları.",
     "kind": "Çok taraflı",
     "source": "https://www.president.gov.ua/en/news/posilennya-ppo-zimovij-paket-pidtrimki-ta-pidpisannya-drone-106549",
-    "lat": 40.7128,
-    "lon": -74.006
-  },
-  {
-    "id": "2026-09-23-ek-575f45cd9",
-    "city": "New York",
-    "date": "23 Eylül 2026",
-    "start_date": "2026-09-23",
-    "end_date": "2026-09-23",
-    "parties": "Ermenistan–Kazakistan | Ararat Mirzoyan–Muhtar Tileuberdi",
-    "topic": "BM Genel Kurulu marjında ikili görüşme.",
-    "kind": "İkili",
-    "source": "https://www.mfa.am/en/press-releases/2026/09/23/Mirzoyan_Tileuberdi/14121",
     "lat": 40.7128,
     "lon": -74.006
   },
@@ -312,56 +312,17 @@
     "lon": -75.6972
   },
   {
-    "id": "2026-10-28-ek-5ea19520d",
-    "city": "Cebu",
+    "id": "2026-10-28-ek-6b8a9f965",
+    "city": "Amman",
     "date": "28 Ekim 2026",
     "start_date": "2026-10-28",
     "end_date": "2026-10-28",
-    "parties": "ABD–Avustralya–Japonya–Filipinler | Savunma bakanları toplantısı",
-    "topic": "ASEAN Savunma Bakanları Toplantısı marjında dörtlü güvenlik iş birliği.",
-    "kind": "Çok taraflı",
-    "source": "https://www.mod.go.jp/en/images/20261028b_usa_aus_phl-j_en.pdf#page=1",
-    "lat": 10.3157,
-    "lon": 123.8854
-  },
-  {
-    "id": "2026-10-28-ek-f78dfcf04",
-    "city": "Cebu",
-    "date": "28 Ekim 2026",
-    "start_date": "2026-10-28",
-    "end_date": "2026-10-28",
-    "parties": "Japonya–Güney Kore | Şinciro Koizumi–Kang Shin-chul",
-    "topic": "İkili savunma iş birliği ve bölgesel güvenlik.",
+    "parties": "Katar–Ürdün | Muhammed bin Abdurrahman Al Sani–Eymen Safedi",
+    "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
     "kind": "İkili",
-    "source": "https://www.mod.go.jp/en/article/2026/10/055bee3338b65e37dc3b4d088b7ae06f6c8704e0.html",
-    "lat": 10.3157,
-    "lon": 123.8854
-  },
-  {
-    "id": "2026-10-28-ek-14b690c64",
-    "city": "Cebu",
-    "date": "28 Ekim 2026",
-    "start_date": "2026-10-28",
-    "end_date": "2026-10-28",
-    "parties": "Hindistan–Güney Kore | Rajnath Singh–Kang Shin-chul",
-    "topic": "Savunma iş birliğinin geliştirilmesi.",
-    "kind": "İkili",
-    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329830&lang=1&reg=1",
-    "lat": 10.3157,
-    "lon": 123.8854
-  },
-  {
-    "id": "2026-10-28-ek-17bf86d1d",
-    "city": "Cebu",
-    "date": "28 Ekim 2026",
-    "start_date": "2026-10-28",
-    "end_date": "2026-10-28",
-    "parties": "Japonya–Hindistan | Şinciro Koizumi–Rajnath Singh",
-    "topic": "Deniz güvenliği ve savunma iş birliği.",
-    "kind": "İkili",
-    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329480&lang=1&reg=3",
-    "lat": 10.3157,
-    "lon": 123.8854
+    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/10/28/prime-minister-and-minister-of-foreign-affairs-meets-jordan%27s-dpm--foreign-minister",
+    "lat": 31.9539,
+    "lon": 35.9106
   },
   {
     "id": "2026-10-28-ek-e65ae5280",
@@ -377,28 +338,28 @@
     "lon": 123.8854
   },
   {
-    "id": "2026-10-28-ek-6b8a9f965",
-    "city": "Amman",
-    "date": "28 Ekim 2026",
-    "start_date": "2026-10-28",
-    "end_date": "2026-10-28",
-    "parties": "Katar–Ürdün | Muhammed bin Abdurrahman Al Sani–Eymen Safedi",
-    "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
-    "kind": "İkili",
-    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/10/28/prime-minister-and-minister-of-foreign-affairs-meets-jordan%27s-dpm--foreign-minister",
-    "lat": 31.9539,
-    "lon": 35.9106
-  },
-  {
-    "id": "2026-10-28-ek-5222c28e5",
+    "id": "2026-10-28-ek-5ea19520d",
     "city": "Cebu",
     "date": "28 Ekim 2026",
     "start_date": "2026-10-28",
     "end_date": "2026-10-28",
-    "parties": "Japonya–Filipinler | Şinciro Koizumi–Gilberto Teodoro",
-    "topic": "Savunma bakanlarının ikili görüşmesi.",
+    "parties": "ABD–Avustralya–Japonya–Filipinler | Savunma bakanları toplantısı",
+    "topic": "ASEAN Savunma Bakanları Toplantısı marjında dörtlü güvenlik iş birliği.",
+    "kind": "Çok taraflı",
+    "source": "https://www.mod.go.jp/en/images/20261028b_usa_aus_phl-j_en.pdf#page=1",
+    "lat": 10.3157,
+    "lon": 123.8854
+  },
+  {
+    "id": "2026-10-28-ek-14b690c64",
+    "city": "Cebu",
+    "date": "28 Ekim 2026",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "parties": "Hindistan–Güney Kore | Rajnath Singh–Kang Shin-chul",
+    "topic": "Savunma iş birliğinin geliştirilmesi.",
     "kind": "İkili",
-    "source": "https://www.mod.go.jp/en/article/2026/10/be6559883d95cd90fa6b2446b99b206cf7a33dd8.html",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329830&lang=1&reg=1",
     "lat": 10.3157,
     "lon": 123.8854
   },
@@ -425,6 +386,45 @@
     "topic": "Savunma sanayisi ve ittifakın caydırıcılığı.",
     "kind": "İkili",
     "source": "https://www.mod.go.jp/en/article/2026/10/2f87c33ad8344908ba5bc80f7f184caa6607e590.html",
+    "lat": 10.3157,
+    "lon": 123.8854
+  },
+  {
+    "id": "2026-10-28-ek-5222c28e5",
+    "city": "Cebu",
+    "date": "28 Ekim 2026",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "parties": "Japonya–Filipinler | Şinciro Koizumi–Gilberto Teodoro",
+    "topic": "Savunma bakanlarının ikili görüşmesi.",
+    "kind": "İkili",
+    "source": "https://www.mod.go.jp/en/article/2026/10/be6559883d95cd90fa6b2446b99b206cf7a33dd8.html",
+    "lat": 10.3157,
+    "lon": 123.8854
+  },
+  {
+    "id": "2026-10-28-ek-f78dfcf04",
+    "city": "Cebu",
+    "date": "28 Ekim 2026",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "parties": "Japonya–Güney Kore | Şinciro Koizumi–Kang Shin-chul",
+    "topic": "İkili savunma iş birliği ve bölgesel güvenlik.",
+    "kind": "İkili",
+    "source": "https://www.mod.go.jp/en/article/2026/10/055bee3338b65e37dc3b4d088b7ae06f6c8704e0.html",
+    "lat": 10.3157,
+    "lon": 123.8854
+  },
+  {
+    "id": "2026-10-28-ek-17bf86d1d",
+    "city": "Cebu",
+    "date": "28 Ekim 2026",
+    "start_date": "2026-10-28",
+    "end_date": "2026-10-28",
+    "parties": "Japonya–Hindistan | Şinciro Koizumi–Rajnath Singh",
+    "topic": "Deniz güvenliği ve savunma iş birliği.",
+    "kind": "İkili",
+    "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329480&lang=1&reg=3",
     "lat": 10.3157,
     "lon": 123.8854
   },
@@ -468,19 +468,6 @@
     "lon": 15.0557
   },
   {
-    "id": "2026-11-10-ek-cbc937bf1",
-    "city": "Antalya",
-    "date": "10 Kasım 2026",
-    "start_date": "2026-11-10",
-    "end_date": "2026-11-10",
-    "parties": "Türkiye–Brezilya | Recep Tayyip Erdoğan–Lula da Silva",
-    "topic": "COP31 marjında ikili görüşme.",
-    "kind": "İkili",
-    "source": "https://www.tccb.gov.tr/haberler/410/166940/cumhurbaskani-erdogan-brezilya-devlet-baskani-lula-da-silva-ile-bir-araya-geldi",
-    "lat": 36.8969,
-    "lon": 30.7133
-  },
-  {
     "id": "2026-11-10-ek-994f7e1e1",
     "city": "Antalya",
     "date": "10 Kasım 2026",
@@ -490,6 +477,19 @@
     "topic": "COP31 marjında ikili görüşme.",
     "kind": "İkili",
     "source": "https://www.aa.com.tr/en/turkiye/turkish-president-meets-bangladeshs-prime-minister-on-sidelines-of-cop31-climate-conference-in-antalya/4119395",
+    "lat": 36.8969,
+    "lon": 30.7133
+  },
+  {
+    "id": "2026-11-10-ek-cbc937bf1",
+    "city": "Antalya",
+    "date": "10 Kasım 2026",
+    "start_date": "2026-11-10",
+    "end_date": "2026-11-10",
+    "parties": "Türkiye–Brezilya | Recep Tayyip Erdoğan–Lula da Silva",
+    "topic": "COP31 marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://www.tccb.gov.tr/haberler/410/166940/cumhurbaskani-erdogan-brezilya-devlet-baskani-lula-da-silva-ile-bir-araya-geldi",
     "lat": 36.8969,
     "lon": 30.7133
   },
@@ -546,19 +546,6 @@
     "lon": 28.9784
   },
   {
-    "id": "2026-11-15-ek-9ff38ffd9",
-    "city": "Kuveyt",
-    "date": "15 Kasım 2026",
-    "start_date": "2026-11-15",
-    "end_date": "2026-11-15",
-    "parties": "Kuveyt–Mısır | Cerrah Cabir el-Ahmed es-Sabah–Bedir Abdülati",
-    "topic": "14. Ortak Komite toplantısında ikili iş birliği ve bölgesel gerilim.",
-    "kind": "İkili",
-    "source": "https://english.aawsat.com/gulf/5341757-egypt-kuwait-discuss-regional-de-escalation-efforts",
-    "lat": 29.3759,
-    "lon": 47.9774
-  },
-  {
     "id": "2026-11-15-ek-0220e45d8",
     "city": "Doha",
     "date": "15 Kasım 2026",
@@ -570,6 +557,19 @@
     "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/11/15/prime-minister-and-minister-of-foreign-affairs-meets-lebanon%27s-prime-minister",
     "lat": 25.2854,
     "lon": 51.531
+  },
+  {
+    "id": "2026-11-15-ek-9ff38ffd9",
+    "city": "Kuveyt",
+    "date": "15 Kasım 2026",
+    "start_date": "2026-11-15",
+    "end_date": "2026-11-15",
+    "parties": "Kuveyt–Mısır | Cerrah Cabir el-Ahmed es-Sabah–Bedir Abdülati",
+    "topic": "14. Ortak Komite toplantısında ikili iş birliği ve bölgesel gerilim.",
+    "kind": "İkili",
+    "source": "https://english.aawsat.com/gulf/5341757-egypt-kuwait-discuss-regional-de-escalation-efforts",
+    "lat": 29.3759,
+    "lon": 47.9774
   },
   {
     "id": "2026-11-16-ek-da42b4442",
@@ -585,17 +585,17 @@
     "lon": 51.531
   },
   {
-    "id": "2026-11-17-ek-307c37d93",
-    "city": "Maskat",
+    "id": "2026-11-17-ek-6d58fb478",
+    "city": "Kuala Lumpur",
     "date": "17 Kasım 2026",
     "start_date": "2026-11-17",
     "end_date": "2026-11-17",
-    "parties": "Umman–İran | Bedir el-Busaidi–Abbas Arakçi",
-    "topic": "Bölgesel gerilimin azaltılması ve müzakere yolları.",
+    "parties": "Malezya–Fransa | Enver İbrahim–Emmanuel Macron",
+    "topic": "Fransa Cumhurbaşkanı’nın Malezya ziyareti.",
     "kind": "İkili",
-    "source": "https://www.fm.gov.om/en/65114/",
-    "lat": 23.588,
-    "lon": 58.3829
+    "source": "https://www.kln.gov.my/uploads/post/01M7SAH3SVSX6DF9QH2P9ZZ838/pdf#page=1",
+    "lat": 3.139,
+    "lon": 101.6869
   },
   {
     "id": "2026-11-17-ek-3d5bebc21",
@@ -609,6 +609,19 @@
     "source": "https://www.whitehouse.gov/briefings-statements/2026/11/quad-leaders-summit-joint-press-release/",
     "lat": 14.5995,
     "lon": 120.9842
+  },
+  {
+    "id": "2026-11-17-ek-307c37d93",
+    "city": "Maskat",
+    "date": "17 Kasım 2026",
+    "start_date": "2026-11-17",
+    "end_date": "2026-11-17",
+    "parties": "Umman–İran | Bedir el-Busaidi–Abbas Arakçi",
+    "topic": "Bölgesel gerilimin azaltılması ve müzakere yolları.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/65114/",
+    "lat": 23.588,
+    "lon": 58.3829
   },
   {
     "id": "2026-11-17-ek-7b1e0b510",
@@ -637,19 +650,6 @@
     "lon": 114.0579
   },
   {
-    "id": "2026-11-17-ek-6d58fb478",
-    "city": "Kuala Lumpur",
-    "date": "17 Kasım 2026",
-    "start_date": "2026-11-17",
-    "end_date": "2026-11-17",
-    "parties": "Malezya–Fransa | Enver İbrahim–Emmanuel Macron",
-    "topic": "Fransa Cumhurbaşkanı’nın Malezya ziyareti.",
-    "kind": "İkili",
-    "source": "https://www.kln.gov.my/uploads/post/01M7SAH3SVSX6DF9QH2P9ZZ838/pdf#page=1",
-    "lat": 3.139,
-    "lon": 101.6869
-  },
-  {
     "id": "2026-11-18-ek-151f39cbe",
     "city": "Shenzhen",
     "date": "18 Kasım 2026",
@@ -676,19 +676,6 @@
     "lon": 114.0579
   },
   {
-    "id": "2026-11-20-ek-9b6384ab2",
-    "city": "Tokyo",
-    "date": "20 Kasım 2026",
-    "start_date": "2026-11-20",
-    "end_date": "2026-11-20",
-    "parties": "Japonya–Şili | Şinciro Koizumi–Fernando Barros",
-    "topic": "Savunma alanında stratejik iş birliği.",
-    "kind": "İkili",
-    "source": "https://www.defensa.cl/chile-y-japon-firman-acuerdo-para-profundizar-cooperacion-estrategica-en-defensa-y-fortalecer-la-seguridad-del-pacifico/",
-    "lat": 35.6762,
-    "lon": 139.6503
-  },
-  {
     "id": "2026-11-20-ek-3a42cb309",
     "city": "Berlin",
     "date": "20 Kasım 2026",
@@ -702,17 +689,17 @@
     "lon": 13.405
   },
   {
-    "id": "2026-11-23-ek-1405110c4",
-    "city": "Rabat",
-    "date": "23 Kasım 2026",
-    "start_date": "2026-11-23",
-    "end_date": "2026-11-23",
-    "parties": "Fas–Madagaskar | Nasır Burita–Alice N’Diaye",
-    "topic": "Ortak İş Birliği Komisyonu öncesinde ikili görüşme.",
+    "id": "2026-11-20-ek-9b6384ab2",
+    "city": "Tokyo",
+    "date": "20 Kasım 2026",
+    "start_date": "2026-11-20",
+    "end_date": "2026-11-20",
+    "parties": "Japonya–Şili | Şinciro Koizumi–Fernando Barros",
+    "topic": "Savunma alanında stratejik iş birliği.",
     "kind": "İkili",
-    "source": "https://maroc.ma/en/news/morocco-madagascar-seal-9-agreements-give-new-impetus-sectoral-cooperation",
-    "lat": 34.0209,
-    "lon": -6.8416
+    "source": "https://www.defensa.cl/chile-y-japon-firman-acuerdo-para-profundizar-cooperacion-estrategica-en-defensa-y-fortalecer-la-seguridad-del-pacifico/",
+    "lat": 35.6762,
+    "lon": 139.6503
   },
   {
     "id": "2026-11-23-ek-5993b4609",
@@ -728,17 +715,17 @@
     "lon": 23.7275
   },
   {
-    "id": "2026-11-24-ek-a80ecefa0",
-    "city": "Ottawa",
-    "date": "24 Kasım 2026",
-    "start_date": "2026-11-24",
-    "end_date": "2026-11-24",
-    "parties": "Katar–Kanada | Muhammed bin Abdurrahman Al Sani–Mark Carney",
-    "topic": "İlk stratejik diyalog toplantısı marjında başbakanların görüşmesi.",
+    "id": "2026-11-23-ek-1405110c4",
+    "city": "Rabat",
+    "date": "23 Kasım 2026",
+    "start_date": "2026-11-23",
+    "end_date": "2026-11-23",
+    "parties": "Fas–Madagaskar | Nasır Burita–Alice N’Diaye",
+    "topic": "Ortak İş Birliği Komisyonu öncesinde ikili görüşme.",
     "kind": "İkili",
-    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/11/24/prime-minister-and-minister-of-foreign-affairs-meets-canada%27s-prime-minister",
-    "lat": 45.4215,
-    "lon": -75.6972
+    "source": "https://maroc.ma/en/news/morocco-madagascar-seal-9-agreements-give-new-impetus-sectoral-cooperation",
+    "lat": 34.0209,
+    "lon": -6.8416
   },
   {
     "id": "2026-11-24-ek-11934db39",
@@ -752,6 +739,19 @@
     "source": "https://romania.mfa.am/en/news/2026/11/24/nikol-pashinyan-and-nicu%C8%99or-dan-discuss-issues-related-to-the-development-of-multi-sectoral-coopera/16544",
     "lat": 44.4268,
     "lon": 26.1025
+  },
+  {
+    "id": "2026-11-24-ek-a80ecefa0",
+    "city": "Ottawa",
+    "date": "24 Kasım 2026",
+    "start_date": "2026-11-24",
+    "end_date": "2026-11-24",
+    "parties": "Katar–Kanada | Muhammed bin Abdurrahman Al Sani–Mark Carney",
+    "topic": "İlk stratejik diyalog toplantısı marjında başbakanların görüşmesi.",
+    "kind": "İkili",
+    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/11/24/prime-minister-and-minister-of-foreign-affairs-meets-canada%27s-prime-minister",
+    "lat": 45.4215,
+    "lon": -75.6972
   },
   {
     "id": "2026-11-25-ek-d380064f5",
@@ -780,19 +780,6 @@
     "lon": -0.1278
   },
   {
-    "id": "2026-11-26-ek-6a77f419b",
-    "city": "Moskova",
-    "date": "26 Kasım 2026",
-    "start_date": "2026-11-26",
-    "end_date": "2026-11-26",
-    "parties": "Kazakistan–Rusya | Kasım Cömert Tokayev–Vladimir Putin",
-    "topic": "AI Journey Forumu öncesinde ikili ilişkiler.",
-    "kind": "İkili",
-    "source": "https://www.akorda.kz/en/head-of-state-holds-meeting-with-president-of-russia-vladimir-putin-26104838",
-    "lat": 55.7558,
-    "lon": 37.6173
-  },
-  {
     "id": "2026-11-26-ek-6fb612a66",
     "city": "Londra",
     "date": "26 Kasım 2026",
@@ -804,6 +791,19 @@
     "source": "https://www.gov.uk/government/news/pm-meeting-with-king-of-jordan-abdullah-ii-26-november-2026",
     "lat": 51.5074,
     "lon": -0.1278
+  },
+  {
+    "id": "2026-11-26-ek-6a77f419b",
+    "city": "Moskova",
+    "date": "26 Kasım 2026",
+    "start_date": "2026-11-26",
+    "end_date": "2026-11-26",
+    "parties": "Kazakistan–Rusya | Kasım Cömert Tokayev–Vladimir Putin",
+    "topic": "AI Journey Forumu öncesinde ikili ilişkiler.",
+    "kind": "İkili",
+    "source": "https://www.akorda.kz/en/head-of-state-holds-meeting-with-president-of-russia-vladimir-putin-26104838",
+    "lat": 55.7558,
+    "lon": 37.6173
   },
   {
     "id": "2026-11-27-ek-8be9d41b1",
@@ -962,19 +962,6 @@
     "lon": 44.3661
   },
   {
-    "id": "2026-12-08-ek-c16b2f4c1",
-    "city": "Londra",
-    "date": "8 Aralık 2026",
-    "start_date": "2026-12-08",
-    "end_date": "2026-12-08",
-    "parties": "Macaristan–Birleşik Krallık | Anita Orbán–Ed Miliband",
-    "topic": "İkili ilişkilerin güçlendirilmesi.",
-    "kind": "İkili",
-    "source": "https://kormany.hu/hirek/orban-anita-londoni-megbeszelese-ed-miliband-brit-kulugyminiszterrel",
-    "lat": 51.5074,
-    "lon": -0.1278
-  },
-  {
     "id": "2026-12-08-ek-8e688a1bd",
     "city": "Abu Dabi",
     "date": "8 Aralık 2026",
@@ -1001,17 +988,17 @@
     "lon": 54.3773
   },
   {
-    "id": "2026-12-09-ek-2090ae7d3",
-    "city": "Bağdat",
-    "date": "9 Aralık 2026",
-    "start_date": "2026-12-09",
-    "end_date": "2026-12-09",
-    "parties": "İran–Irak | Abbas Arakçi–Fuad Hüseyin",
-    "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+    "id": "2026-12-08-ek-c16b2f4c1",
+    "city": "Londra",
+    "date": "8 Aralık 2026",
+    "start_date": "2026-12-08",
+    "end_date": "2026-12-08",
+    "parties": "Macaristan–Birleşik Krallık | Anita Orbán–Ed Miliband",
+    "topic": "İkili ilişkilerin güçlendirilmesi.",
     "kind": "İkili",
-    "source": "https://anewz.tv/region/middle-east/27963/iran-and-iraq-hold-talks-amid-mounting-us-pressure/news",
-    "lat": 33.3152,
-    "lon": 44.3661
+    "source": "https://kormany.hu/hirek/orban-anita-londoni-megbeszelese-ed-miliband-brit-kulugyminiszterrel",
+    "lat": 51.5074,
+    "lon": -0.1278
   },
   {
     "id": "2026-12-09-ek-6ce2c6f59",
@@ -1023,6 +1010,19 @@
     "topic": "Sınır güvenliği ve bölgesel gerilimin azaltılması.",
     "kind": "İkili",
     "source": "https://iranpress.ir/content/322921/iranian-foreign-minister-meets-iraqi-prime-minister-baghdad",
+    "lat": 33.3152,
+    "lon": 44.3661
+  },
+  {
+    "id": "2026-12-09-ek-2090ae7d3",
+    "city": "Bağdat",
+    "date": "9 Aralık 2026",
+    "start_date": "2026-12-09",
+    "end_date": "2026-12-09",
+    "parties": "İran–Irak | Abbas Arakçi–Fuad Hüseyin",
+    "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://anewz.tv/region/middle-east/27963/iran-and-iraq-hold-talks-amid-mounting-us-pressure/news",
     "lat": 33.3152,
     "lon": 44.3661
   },
@@ -1066,19 +1066,6 @@
     "lon": 101.6964
   },
   {
-    "id": "2026-12-13-ek-06c50128d",
-    "city": "Miami",
-    "date": "13 Aralık 2026",
-    "start_date": "2026-12-13",
-    "end_date": "2026-12-13",
-    "parties": "Özbekistan–Azerbaycan | Şevket Mirziyoyev–İlham Aliyev",
-    "topic": "İkili ilişkiler.",
-    "kind": "İkili",
-    "source": "https://www.president.uz/en/lists/view/9948",
-    "lat": 25.7617,
-    "lon": -80.1918
-  },
-  {
     "id": "2026-12-13-ek-04faa14c3",
     "city": "Miami",
     "date": "13 Aralık 2026",
@@ -1088,6 +1075,19 @@
     "topic": "G20 Zirvesi öncesinde ikili görüşme.",
     "kind": "İkili",
     "source": "https://www.gov.uk/government/news/pm-meeting-with-prime-minister-modi-of-india-13-december-2026",
+    "lat": 25.7617,
+    "lon": -80.1918
+  },
+  {
+    "id": "2026-12-13-ek-06c50128d",
+    "city": "Miami",
+    "date": "13 Aralık 2026",
+    "start_date": "2026-12-13",
+    "end_date": "2026-12-13",
+    "parties": "Özbekistan–Azerbaycan | Şevket Mirziyoyev–İlham Aliyev",
+    "topic": "İkili ilişkiler.",
+    "kind": "İkili",
+    "source": "https://www.president.uz/en/lists/view/9948",
     "lat": 25.7617,
     "lon": -80.1918
   },
@@ -1105,19 +1105,6 @@
     "lon": 4.3517
   },
   {
-    "id": "2026-12-14-ek-f1b0556e7",
-    "city": "Miami",
-    "date": "14 Aralık 2026",
-    "start_date": "2026-12-14",
-    "end_date": "2026-12-14",
-    "parties": "Birleşik Krallık–Çin | Andy Burnham–Şi Cinping",
-    "topic": "G20 Zirvesi marjında ikili görüşme.",
-    "kind": "İkili",
-    "source": "https://www.gov.uk/government/news/pm-meeting-with-president-xi-of-china-14-dec-2026",
-    "lat": 25.7617,
-    "lon": -80.1918
-  },
-  {
     "id": "2026-12-14-ek-a0a2ee924",
     "city": "Doral",
     "date": "14 Aralık 2026",
@@ -1129,6 +1116,19 @@
     "source": "https://www.pm.gc.ca/en/news/readouts/2026/12/14/prime-minister-carney-meets-chancellor-germany-friedrich-merz",
     "lat": 25.8195,
     "lon": -80.3553
+  },
+  {
+    "id": "2026-12-14-ek-f1b0556e7",
+    "city": "Miami",
+    "date": "14 Aralık 2026",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-14",
+    "parties": "Birleşik Krallık–Çin | Andy Burnham–Şi Cinping",
+    "topic": "G20 Zirvesi marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://www.gov.uk/government/news/pm-meeting-with-president-xi-of-china-14-dec-2026",
+    "lat": 25.7617,
+    "lon": -80.1918
   },
   {
     "id": "2026-12-15-ek-e8f0a67eb",
@@ -1144,6 +1144,32 @@
     "lon": 125.5603
   },
   {
+    "id": "2026-12-15-ek-ad428ecc5",
+    "city": "Doral",
+    "date": "15 Aralık 2026",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "parties": "Kanada–Güney Kore | Mark Carney–Lee Jae Myung",
+    "topic": "G20 Zirvesi marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-republic-korea-lee-jae-myung",
+    "lat": 25.8195,
+    "lon": -80.3553
+  },
+  {
+    "id": "2026-12-15-ek-08824ce63",
+    "city": "Doral",
+    "date": "15 Aralık 2026",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "parties": "Kanada–Meksika–Brezilya | Mark Carney, Claudia Sheinbaum ve Lula da Silva",
+    "topic": "G20 Zirvesi marjında üçlü görüşme.",
+    "kind": "Çok taraflı",
+    "source": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-mexico-claudia-sheinbaum-and",
+    "lat": 25.8195,
+    "lon": -80.3553
+  },
+  {
     "id": "2026-12-15-ek-f9a9b891d",
     "city": "Miami",
     "date": "15 Aralık 2026",
@@ -1155,19 +1181,6 @@
     "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/15/us-president-meets-prime-minister-and-minister-of-foreign-affairs",
     "lat": 25.7617,
     "lon": -80.1918
-  },
-  {
-    "id": "2026-12-15-ek-d45e8a61b",
-    "city": "Varşova",
-    "date": "15 Aralık 2026",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "parties": "Polonya–Letonya | Radosław Sikorski–Ģirts Jaunzems",
-    "topic": "Güvenlik, Ukrayna’ya destek ve göç.",
-    "kind": "İkili",
-    "source": "https://www.gov.pl/web/diplomacy/polands-and-latvias-top-diplomats-meet",
-    "lat": 52.2297,
-    "lon": 21.0122
   },
   {
     "id": "2026-12-15-ek-ceb09b9af",
@@ -1209,30 +1222,17 @@
     "lon": -80.1918
   },
   {
-    "id": "2026-12-15-ek-ad428ecc5",
-    "city": "Doral",
+    "id": "2026-12-15-ek-d45e8a61b",
+    "city": "Varşova",
     "date": "15 Aralık 2026",
     "start_date": "2026-12-15",
     "end_date": "2026-12-15",
-    "parties": "Kanada–Güney Kore | Mark Carney–Lee Jae Myung",
-    "topic": "G20 Zirvesi marjında ikili görüşme.",
+    "parties": "Polonya–Letonya | Radosław Sikorski–Ģirts Jaunzems",
+    "topic": "Güvenlik, Ukrayna’ya destek ve göç.",
     "kind": "İkili",
-    "source": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-republic-korea-lee-jae-myung",
-    "lat": 25.8195,
-    "lon": -80.3553
-  },
-  {
-    "id": "2026-12-15-ek-08824ce63",
-    "city": "Doral",
-    "date": "15 Aralık 2026",
-    "start_date": "2026-12-15",
-    "end_date": "2026-12-15",
-    "parties": "Kanada–Meksika–Brezilya | Mark Carney, Claudia Sheinbaum ve Lula da Silva",
-    "topic": "G20 Zirvesi marjında üçlü görüşme.",
-    "kind": "Çok taraflı",
-    "source": "https://www.pm.gc.ca/en/news/readouts/2026/12/15/prime-minister-carney-meets-president-mexico-claudia-sheinbaum-and",
-    "lat": 25.8195,
-    "lon": -80.3553
+    "source": "https://www.gov.pl/web/diplomacy/polands-and-latvias-top-diplomats-meet",
+    "lat": 52.2297,
+    "lon": 21.0122
   },
   {
     "id": "2026-12-16-ek-a8b7d1daf",
@@ -1280,11 +1280,24 @@
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "parties": "Etiyopya–Somali | Abiy Ahmed–Hasan Şeyh Mahmud",
-    "topic": "Somali Cumhurbaşkanı’nın Etiyopya ziyareti.",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Addis Ababa): Abiy Ahmed–Hasan Şeyh Mahmud (Başbakan – Devlet Başkanı). Somali Cumhurbaşkanı’nın Etiyopya ziyareti.",
     "kind": "İkili",
     "source": "https://africa.dailynewsegypt.com/ethiopia-abiy-somalia-hassan-sheikh/",
     "lat": 8.9806,
-    "lon": 38.7578
+    "lon": 38.7578,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Addis Ababa",
+        "parties": "Abiy Ahmed–Hasan Şeyh Mahmud",
+        "level": "Başbakan – Devlet Başkanı",
+        "topic": "Somali Cumhurbaşkanı’nın Etiyopya ziyareti.",
+        "sources": [
+          "https://africa.dailynewsegypt.com/ethiopia-abiy-somalia-hassan-sheikh/"
+        ],
+        "main": true
+      }
+    ]
   },
   {
     "id": "2026-12-21-ek-6126535bb",
@@ -1293,50 +1306,24 @@
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "parties": "7. Orta Asya–Çin Dışişleri Bakanları Toplantısı | Çin ve Orta Asya ülkeleri",
-    "topic": "Bölgesel iş birliği.",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Quanzhou): Çin ve Orta Asya ülkeleri (Dışişleri Bakanları toplantısı; Türkmenistan bakan yardımcısı düzeyinde temsil edildi). Bölgesel iş birliği.",
     "kind": "Çok taraflı",
     "source": "https://mfa.gov.tm/en/news/6551",
     "lat": 24.8741,
-    "lon": 118.6757
-  },
-  {
-    "id": "2026-12-21-ek-249e12dcf",
-    "city": "Şam",
-    "date": "21 Aralık 2026",
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-21",
-    "parties": "Suriye–Estonya | Ahmed eş-Şara–Margus Tsahkna",
-    "topic": "Estonya Dışişleri Bakanı’nın Şam ziyareti.",
-    "kind": "İkili",
-    "source": "https://www.vm.ee/en/news/tsahkna-syrian-president-and-foreign-minister-stable-syria-important-partner-estonia-and",
-    "lat": 33.5138,
-    "lon": 36.2765
-  },
-  {
-    "id": "2026-12-21-ek-4d937c010",
-    "city": "Şam",
-    "date": "21 Aralık 2026",
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-21",
-    "parties": "Suriye–Estonya | Esad Hasan Şeybani–Margus Tsahkna",
-    "topic": "İkili ilişkilerin geliştirilmesi.",
-    "kind": "İkili",
-    "source": "https://www.vm.ee/en/news/tsahkna-syrian-president-and-foreign-minister-stable-syria-important-partner-estonia-and",
-    "lat": 33.5138,
-    "lon": 36.2765
-  },
-  {
-    "id": "2026-12-21-ek-1bfae5ae2",
-    "city": "St. Petersburg",
-    "date": "21 Aralık 2026",
-    "start_date": "2026-12-21",
-    "end_date": "2026-12-21",
-    "parties": "Kırgızistan–Rusya | Sadır Caparov–Vladimir Putin",
-    "topic": "Stratejik ortaklık ve müttefiklik ilişkileri.",
-    "kind": "İkili",
-    "source": "https://www.trend.az/casia/kyrgyzstan/4260345.html",
-    "lat": 59.9343,
-    "lon": 30.3351
+    "lon": 118.6757,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Quanzhou",
+        "parties": "Çin ve Orta Asya ülkeleri",
+        "level": "Dışişleri Bakanları toplantısı; Türkmenistan bakan yardımcısı düzeyinde temsil edildi",
+        "topic": "Bölgesel iş birliği.",
+        "sources": [
+          "https://mfa.gov.tm/en/news/6551"
+        ],
+        "main": true
+      }
+    ]
   },
   {
     "id": "2026-12-21-ek-a36b8789c",
@@ -1345,11 +1332,51 @@
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "parties": "BDT Devlet Başkanları Gayriresmî Toplantısı | Bağımsız Devletler Topluluğu",
-    "topic": "Üye ülkeler arasında iş birliği.",
+    "topic": "Ana görüşme — 21 Aralık 2026 (St. Petersburg): Bağımsız Devletler Topluluğu (Devlet ve Hükûmet Başkanları). Üye ülkeler arasında iş birliği.",
     "kind": "Çok taraflı",
     "source": "https://www.akorda.kz/en/president-kassym-jomart-tokayev-participates-in-an-informal-meeting-of-the-cis-heads-of-state-2111630",
     "lat": 59.9343,
-    "lon": 30.3351
+    "lon": 30.3351,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "St. Petersburg",
+        "parties": "Bağımsız Devletler Topluluğu",
+        "level": "Devlet ve Hükûmet Başkanları",
+        "topic": "Üye ülkeler arasında iş birliği.",
+        "sources": [
+          "https://www.akorda.kz/en/president-kassym-jomart-tokayev-participates-in-an-informal-meeting-of-the-cis-heads-of-state-2111630",
+          "https://uza.uz/en/posts/president-of-uzbekistan-takes-part-in-an-informal-meeting-of-cis-heads-of-state_962421"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-ek-1bfae5ae2",
+    "city": "St. Petersburg",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "Kırgızistan–Rusya | Sadır Caparov–Vladimir Putin",
+    "topic": "Ana görüşme — 21 Aralık 2026 (St. Petersburg): Sadır Caparov–Vladimir Putin (Devlet Başkanı – Devlet Başkanı). Stratejik ortaklık ve müttefiklik ilişkileri.",
+    "kind": "İkili",
+    "source": "https://www.trend.az/casia/kyrgyzstan/4260345.html",
+    "lat": 59.9343,
+    "lon": 30.3351,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "St. Petersburg",
+        "parties": "Sadır Caparov–Vladimir Putin",
+        "level": "Devlet Başkanı – Devlet Başkanı",
+        "topic": "Stratejik ortaklık ve müttefiklik ilişkileri.",
+        "sources": [
+          "https://www.trend.az/casia/kyrgyzstan/4260345.html"
+        ],
+        "main": true
+      }
+    ]
   },
   {
     "id": "2026-12-21-ek-6514a0f3b",
@@ -1358,11 +1385,61 @@
     "start_date": "2026-12-21",
     "end_date": "2026-12-21",
     "parties": "Hindistan–Mısır | Rajnath Singh–Eşref Salim Zahir",
-    "topic": "Savunma ortaklığının geliştirilmesi.",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Yeni Delhi): Rajnath Singh–Eşref Salim Zahir (Savunma Bakanı – Savunma Bakanı). Savunma ortaklığının geliştirilmesi.",
     "kind": "İkili",
     "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352669&lang=2&reg=48",
     "lat": 28.6139,
-    "lon": 77.209
+    "lon": 77.209,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Yeni Delhi",
+        "parties": "Rajnath Singh–Eşref Salim Zahir",
+        "level": "Savunma Bakanı – Savunma Bakanı",
+        "topic": "Savunma ortaklığının geliştirilmesi.",
+        "sources": [
+          "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2352669&lang=2&reg=48"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-ek-249e12dcf",
+    "city": "Şam",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "Suriye–Estonya | Ahmed eş-Şara–Margus Tsahkna",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Şam): Ahmed eş-Şara–Margus Tsahkna (Devlet Başkanı – Dışişleri Bakanı). Estonya Dışişleri Bakanı’nın Şam ziyareti. · Diğer temas — 21 Aralık 2026 (Şam): Esad Hasan Şeybani–Margus Tsahkna (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkilerin geliştirilmesi.",
+    "kind": "İkili",
+    "source": "https://www.vm.ee/en/news/tsahkna-syrian-president-and-foreign-minister-stable-syria-important-partner-estonia-and",
+    "lat": 33.5138,
+    "lon": 36.2765,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Şam",
+        "parties": "Ahmed eş-Şara–Margus Tsahkna",
+        "level": "Devlet Başkanı – Dışişleri Bakanı",
+        "topic": "Estonya Dışişleri Bakanı’nın Şam ziyareti.",
+        "sources": [
+          "https://www.vm.ee/en/news/tsahkna-syrian-president-and-foreign-minister-stable-syria-important-partner-estonia-and"
+        ],
+        "main": true
+      },
+      {
+        "date": "21 Aralık 2026",
+        "city": "Şam",
+        "parties": "Esad Hasan Şeybani–Margus Tsahkna",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkilerin geliştirilmesi.",
+        "sources": [
+          "https://www.vm.ee/en/news/tsahkna-syrian-president-and-foreign-minister-stable-syria-important-partner-estonia-and"
+        ],
+        "main": false
+      }
+    ]
   },
   {
     "id": "2026-12-22-ek-092fb465b",
@@ -1371,11 +1448,25 @@
     "start_date": "2026-12-22",
     "end_date": "2026-12-22",
     "parties": "Yunanistan–Suudi Arabistan | Kiryakos Miçotakis–Halid bin Selman",
-    "topic": "Suudi Arabistan Savunma Bakanı’nın kabulü.",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Atina): Kiryakos Miçotakis–Halid bin Selman (Başbakan – Savunma Bakanı). Suudi Arabistan Savunma Bakanı’nın kabulü.",
     "kind": "İkili",
     "source": "https://www.primeminister.gr/en/2026/12/22/40005",
     "lat": 37.9838,
-    "lon": 23.7275
+    "lon": 23.7275,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Atina",
+        "parties": "Kiryakos Miçotakis–Halid bin Selman",
+        "level": "Başbakan – Savunma Bakanı",
+        "topic": "Suudi Arabistan Savunma Bakanı’nın kabulü.",
+        "sources": [
+          "https://www.primeminister.gr/en/2026/12/22/40005",
+          "https://www.spa.gov.sa/en/N2762752"
+        ],
+        "main": true
+      }
+    ]
   },
   {
     "id": "2026-12-22-ek-6a77f419b",
@@ -1384,11 +1475,24 @@
     "start_date": "2026-12-22",
     "end_date": "2026-12-22",
     "parties": "Kazakistan–Rusya | Kasım Cömert Tokayev–Vladimir Putin",
-    "topic": "Yüksek Avrasya Ekonomik Konseyi toplantısı marjında ikili görüşme.",
+    "topic": "Ana görüşme — 22 Aralık 2026 (St. Petersburg): Kasım Cömert Tokayev–Vladimir Putin (Devlet Başkanı – Devlet Başkanı). Yüksek Avrasya Ekonomik Konseyi toplantısı marjında ikili görüşme.",
     "kind": "İkili",
     "source": "https://mirror.akorda.kz/en/kassym-jomart-tokayev-meets-with-vladimir-putin-22111730",
     "lat": 59.9343,
-    "lon": 30.3351
+    "lon": 30.3351,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "St. Petersburg",
+        "parties": "Kasım Cömert Tokayev–Vladimir Putin",
+        "level": "Devlet Başkanı – Devlet Başkanı",
+        "topic": "Yüksek Avrasya Ekonomik Konseyi toplantısı marjında ikili görüşme.",
+        "sources": [
+          "https://mirror.akorda.kz/en/kassym-jomart-tokayev-meets-with-vladimir-putin-22111730"
+        ],
+        "main": true
+      }
+    ]
   },
   {
     "id": "2026-12-22-ek-dccba954f",
@@ -1397,10 +1501,24 @@
     "start_date": "2026-12-22",
     "end_date": "2026-12-22",
     "parties": "Yüksek Avrasya Ekonomik Konseyi Toplantısı | Avrasya Ekonomik Birliği",
-    "topic": "Ekonomik bütünleşme, ulaştırma ve lojistik.",
+    "topic": "Ana görüşme — 22 Aralık 2026 (St. Petersburg): Avrasya Ekonomik Birliği (Devlet ve Hükûmet Başkanları). Ekonomik bütünleşme, ulaştırma ve lojistik.",
     "kind": "Çok taraflı",
     "source": "https://akorda.kz/en/supreme-eurasian-economic-council-holds-a-meeting-in-an-expanded-format-22113523",
     "lat": 59.9343,
-    "lon": 30.3351
+    "lon": 30.3351,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "St. Petersburg",
+        "parties": "Avrasya Ekonomik Birliği",
+        "level": "Devlet ve Hükûmet Başkanları",
+        "topic": "Ekonomik bütünleşme, ulaştırma ve lojistik.",
+        "sources": [
+          "https://akorda.kz/en/supreme-eurasian-economic-council-holds-a-meeting-in-an-expanded-format-22113523",
+          "https://president.uz/en/lists/view/9977"
+        ],
+        "main": true
+      }
+    ]
   }
 ]
