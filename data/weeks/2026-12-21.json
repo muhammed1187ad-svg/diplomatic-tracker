@@ -1,0 +1,1779 @@
+[
+  {
+    "id": "2026-12-21-001",
+    "city": "Amman",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "Ürdün–Polonya | Kral II. Abdullah–Radosław Sikorski",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Amman): Kral II. Abdullah–Radosław Sikorski (Devlet Başkanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel gelişmeler. · Diğer temas — 21 Aralık 2026 (Amman): Eymen Safedi–Radosław Sikorski (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve Orta Doğu'daki gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.rhc.jo/en/news/king-receives-poland-deputy-prime-minister-foreign-minister",
+    "lat": 31.9539,
+    "lon": 35.9106,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Amman",
+        "parties": "Kral II. Abdullah–Radosław Sikorski",
+        "level": "Devlet Başkanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.rhc.jo/en/news/king-receives-poland-deputy-prime-minister-foreign-minister",
+          "https://petra.gov.jo/eventum/htdocs/index.php/en/news/king-receives-poland-deputy-prime-minister-foreign-minister"
+        ],
+        "main": true
+      },
+      {
+        "date": "21 Aralık 2026",
+        "city": "Amman",
+        "parties": "Eymen Safedi–Radosław Sikorski",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve Orta Doğu'daki gelişmeler.",
+        "sources": [
+          "https://petra.gov.jo/eventum/htdocs/index.php/en/news/jordan-poland-foreign-minister-talk-cooperation%C2%A0"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-004",
+    "city": "Bağdat",
+    "date": "21–24 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-24",
+    "parties": "Katar–Irak | Muhammed el-Huleyfi–Nizar Amedi",
+    "topic": "Ana görüşme — 24 Aralık 2026 (Bağdat): Muhammed el-Huleyfi–Nizar Amedi (Dışişleri devlet bakanı (bakanlığa bağlı) – Devlet Başkanı). İkili ilişkiler ve bölgesel gelişmeler. · Diğer temas — 24 Aralık 2026 (Bağdat): Muhammed el-Huleyfi–Ali ez-Zeydi (Dışişleri devlet bakanı (bakanlığa bağlı) – Başbakan). İkili ilişkiler ve bölgesel gelişmeler. · Diğer temas — 21 Aralık 2026 (Doha): Suud bin Abdurrahman Al Sani–Naif Makif eş-Şemmari (Savunma Bakanı – Savunma Bakanı). Savunma alanında iş birliği.",
+    "kind": "İkili",
+    "source": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/24/iraqi-president-meets-minister-of-state-at-ministry-of-foreign-affairs",
+    "lat": 33.3152,
+    "lon": 44.3661,
+    "contacts": [
+      {
+        "date": "24 Aralık 2026",
+        "city": "Bağdat",
+        "parties": "Muhammed el-Huleyfi–Nizar Amedi",
+        "level": "Dışişleri devlet bakanı (bakanlığa bağlı) – Devlet Başkanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/24/iraqi-president-meets-minister-of-state-at-ministry-of-foreign-affairs",
+          "https://www.shafaq.com/en/Iraq/Iraq-Qatar-explore-long-term-economic-partnership"
+        ],
+        "main": true
+      },
+      {
+        "date": "24 Aralık 2026",
+        "city": "Bağdat",
+        "parties": "Muhammed el-Huleyfi–Ali ez-Zeydi",
+        "level": "Dışişleri devlet bakanı (bakanlığa bağlı) – Başbakan",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/12/24/iraqi-prime-minister-meets-minister-of-state-at-ministry-of-foreign-affairs",
+          "https://www.shafaq.com/en/Iraq/Iraq-Qatar-explore-long-term-economic-partnership"
+        ],
+        "main": false
+      },
+      {
+        "date": "21 Aralık 2026",
+        "city": "Doha",
+        "parties": "Suud bin Abdurrahman Al Sani–Naif Makif eş-Şemmari",
+        "level": "Savunma Bakanı – Savunma Bakanı",
+        "topic": "Savunma alanında iş birliği.",
+        "sources": [
+          "https://thepeninsulaqatar.com/article/21/12/2026/deputy-prime-minister-meets-iraqi-minister-of-defense",
+          "https://qna.org.qa/en/news/news-details?date=21%2F12%2F2026&id=deputy-prime-minister-and-minister-of-state-for-defense-affairs-meets-iraqi-minister-of-defense"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-003",
+    "city": "Budapeşte",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "Macaristan–Romanya | Anita Orbán–Dan Neculăescu",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Budapeşte): Anita Orbán–Dan Neculăescu (Dışişleri Bakanı – Dışişleri Bakanı). İkili diplomatik ilişkiler.",
+    "kind": "İkili",
+    "source": "https://kormany.hu/kormanyzat/kulugyminiszter/kulugyminiszterium/orban-anita-talalkozoja-dan-neculaescu-roman-kulugyminiszterrel",
+    "lat": 47.4979,
+    "lon": 19.0402,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Budapeşte",
+        "parties": "Anita Orbán–Dan Neculăescu",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili diplomatik ilişkiler.",
+        "sources": [
+          "https://kormany.hu/kormanyzat/kulugyminiszter/kulugyminiszterium/orban-anita-talalkozoja-dan-neculaescu-roman-kulugyminiszterrel",
+          "https://agerpres.ro/english/2026/12/22/formin-neculaescu-proposes-in-budapest-first-memorandum-on-romanian-hungarian-political-consultation--1624629"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-005",
+    "city": "Kudüs",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "GKRY–İsrail | Konstantinos Kombos–Yair Lapid",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Kudüs): Konstantinos Kombos–Yair Lapid (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel iş birliği. · Diğer temas — 21 Aralık 2026 (Kudüs): Konstantinos Kombos–Avigdor Liberman (Dışişleri Bakanı – Savunma Bakanı). Savunma ilişkileri ve bölgesel güvenlik.",
+    "kind": "İkili",
+    "source": "https://www.gov.cy/en/foreign-policy/statement-by-the-minister-of-foreign-affairs-of-the-republic-of-cyprus-mr-constantinos-kombos-following-his-meeting-with-the-minister-of-foreign-affairs-of-the-state-of-israel-mr-yair-lapid/",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Kudüs",
+        "parties": "Konstantinos Kombos–Yair Lapid",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel iş birliği.",
+        "sources": [
+          "https://www.gov.cy/en/foreign-policy/statement-by-the-minister-of-foreign-affairs-of-the-republic-of-cyprus-mr-constantinos-kombos-following-his-meeting-with-the-minister-of-foreign-affairs-of-the-state-of-israel-mr-yair-lapid/",
+          "https://www.cna.org.cy/en/politics/article/11387878/lapid-expresses-israel-s-gratitude-for-cyprus-support-following-a-meeting-with-kombos"
+        ],
+        "main": true
+      },
+      {
+        "date": "21 Aralık 2026",
+        "city": "Kudüs",
+        "parties": "Konstantinos Kombos–Avigdor Liberman",
+        "level": "Dışişleri Bakanı – Savunma Bakanı",
+        "topic": "Savunma ilişkileri ve bölgesel güvenlik.",
+        "sources": [
+          "https://www.timesofisrael.com/liveblog_entry/liberman-discusses-defense-ties-with-visiting-cypriot-fm-stresses-need-to-disarm-hamas-hezbollah/",
+          "https://www.newscyprus.eu/en/news/sinantiseis-kompoy-me-lapint-kai-limperman-sto-israil"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-007",
+    "city": "Kudüs",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "İsrail–Barış Kurulu | Gadi Eisenkot–Barış Kurulu üst düzey temsilcileri",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Kudüs): Gadi Eisenkot–Barış Kurulu üst düzey temsilcileri (Başbakan – Barış Kurulu temsilcileri). Gazze planı ve önceki taahhütlerin uygulanması.",
+    "kind": "İkili",
+    "source": "https://embassies.gov.il/ankara/en/news/pm-eisenkot-meets-senior-members-board-peace-21-dec-2026",
+    "lat": 31.7683,
+    "lon": 35.2137,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Kudüs",
+        "parties": "Gadi Eisenkot–Barış Kurulu üst düzey temsilcileri",
+        "level": "Başbakan – Barış Kurulu temsilcileri",
+        "topic": "Gazze planı ve önceki taahhütlerin uygulanması.",
+        "sources": [
+          "https://embassies.gov.il/ankara/en/news/pm-eisenkot-meets-senior-members-board-peace-21-dec-2026"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-008",
+    "city": "Maskat",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "Umman–Pakistan | Sultan Heysem bin Tarık–Şahbaz Şerif",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Maskat): Sultan Heysem bin Tarık–Şahbaz Şerif (Devlet Başkanı – Başbakan). İkili ilişkiler, ekonomik ortaklık ve bölgesel gelişmeler. · Diğer temas — 21 Aralık 2026 (Maskat): Bedr el-Buseydi–Şahbaz Şerif (Dışişleri Bakanı – Başbakan). İkili iş birliği ve bölgesel diplomasi.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69202/",
+    "lat": 23.588,
+    "lon": 58.3829,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Maskat",
+        "parties": "Sultan Heysem bin Tarık–Şahbaz Şerif",
+        "level": "Devlet Başkanı – Başbakan",
+        "topic": "İkili ilişkiler, ekonomik ortaklık ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.fm.gov.om/en/69202/",
+          "https://www.dawn.com/news/2052976",
+          "https://www.pmo.gov.pk/press_release_detailes.php?pr_id=7693"
+        ],
+        "main": true
+      },
+      {
+        "date": "21 Aralık 2026",
+        "city": "Maskat",
+        "parties": "Bedr el-Buseydi–Şahbaz Şerif",
+        "level": "Dışişleri Bakanı – Başbakan",
+        "topic": "İkili iş birliği ve bölgesel diplomasi.",
+        "sources": [
+          "https://www.fm.gov.om/en/69140/",
+          "https://www.pmo.gov.pk/press_release_detailes.php?pr_id=7691"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-010",
+    "city": "Roma",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "İtalya–Libya | Antonio Tajani–Abdüsselam ez-Zubi",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Roma): Antonio Tajani–Abdüsselam ez-Zubi (Dışişleri Bakanı – Savunma Bakanlığı müsteşarı). Göç yönetimi ve güvenlik alanında iş birliği. · Diğer temas — 21 Aralık 2026 (Roma): Guido Crosetto–Abdüsselam ez-Zubi (Savunma Bakanı – Savunma Bakanlığı müsteşarı). Deniz güvenliği, sahil güvenlik iş birliği ve göç yönetimi.",
+    "kind": "İkili",
+    "source": "https://www.ansa.it/ansamed/it/notizie/rubriche/nazioni/2026/12/22/roma-si-muove-lavora-con-la-libia-e-potenzia-i-controlli-di-tripoli_9efb253d-f4b0-44f0-8b9c-4f511d34aebe.html",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Roma",
+        "parties": "Antonio Tajani–Abdüsselam ez-Zubi",
+        "level": "Dışişleri Bakanı – Savunma Bakanlığı müsteşarı",
+        "topic": "Göç yönetimi ve güvenlik alanında iş birliği.",
+        "sources": [
+          "https://www.ansa.it/ansamed/it/notizie/rubriche/nazioni/2026/12/22/roma-si-muove-lavora-con-la-libia-e-potenzia-i-controlli-di-tripoli_9efb253d-f4b0-44f0-8b9c-4f511d34aebe.html",
+          "https://documenti.camera.it/leg19/resoconti/assemblea/html/sed0766/leg.19.sed0766.allegato_b.pdf#page=8"
+        ],
+        "main": true
+      },
+      {
+        "date": "21 Aralık 2026",
+        "city": "Roma",
+        "parties": "Guido Crosetto–Abdüsselam ez-Zubi",
+        "level": "Savunma Bakanı – Savunma Bakanlığı müsteşarı",
+        "topic": "Deniz güvenliği, sahil güvenlik iş birliği ve göç yönetimi.",
+        "sources": [
+          "https://lana.gov.ly/post.php?id=372682&lang=en",
+          "https://www.agenzianova.com/en/news/Libya%3A-Tripoli-military-leaders-in-Rome--Crosetto-and-Al-Zubi-discuss-new-naval-units-and-migration/"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-012",
+    "city": "Roma",
+    "date": "21 Aralık 2026",
+    "start_date": "2026-12-21",
+    "end_date": "2026-12-21",
+    "parties": "İtalya–Suudi Arabistan | Guido Crosetto–Halid bin Selman",
+    "topic": "Ana görüşme — 21 Aralık 2026 (Roma): Guido Crosetto–Halid bin Selman (Savunma Bakanı – Savunma Bakanı). Savunma ilişkileri ve Orta Doğu'da gerilimin azaltılması.",
+    "kind": "İkili",
+    "source": "https://www.difesa.it/eng/primo-piano/minister-crosetto-meets-with-the-minister-of-defence-of-saudi-arabia/120363.html",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "contacts": [
+      {
+        "date": "21 Aralık 2026",
+        "city": "Roma",
+        "parties": "Guido Crosetto–Halid bin Selman",
+        "level": "Savunma Bakanı – Savunma Bakanı",
+        "topic": "Savunma ilişkileri ve Orta Doğu'da gerilimin azaltılması.",
+        "sources": [
+          "https://www.difesa.it/eng/primo-piano/minister-crosetto-meets-with-the-minister-of-defence-of-saudi-arabia/120363.html",
+          "https://defencearabia.com/en/khalid-bin-salman-crosetto-rome-defence-talks-en/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-013",
+    "city": "Baabda",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Fransa–Lübnan | Emmanuel Macron–Joseph Avn",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Baabda): Emmanuel Macron–Joseph Avn (Devlet Başkanı – Devlet Başkanı). Lübnan'ın egemenliği, güvenliği ve UNIFIL sonrası durum.",
+    "kind": "İkili",
+    "source": "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
+    "lat": 33.8339,
+    "lon": 35.5448,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Baabda",
+        "parties": "Emmanuel Macron–Joseph Avn",
+        "level": "Devlet Başkanı – Devlet Başkanı",
+        "topic": "Lübnan'ın egemenliği, güvenliği ve UNIFIL sonrası durum.",
+        "sources": [
+          "https://www.al-monitor.com/originals/2026/12/macron-meets-lebanons-president-unifil-exit-looms-what-know",
+          "https://www.elysee.fr/en/emmanuel-macron/2026/12/21/visit-to-the-french-forces-deployed-in-lebanon",
+          "https://palsawa.com/en/arab/2026/12/22/macron-in-baabda-for-talks-with-aoun-amid-southern-escalation-beirut-unrest"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-014",
+    "city": "Bezmer",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Bulgaristan–İtalya | Velislava Petrova–Antonio Tajani",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Bezmer): Velislava Petrova–Antonio Tajani (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve NATO kapsamında güvenlik iş birliği.",
+    "kind": "İkili",
+    "source": "https://bntnews.bg/news/foreign-ministers-of-bulgaria-and-italy-discuss-security-on-nato-39s-eastern-flank-1428850news.html",
+    "lat": 42.4548,
+    "lon": 26.352,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Bezmer",
+        "parties": "Velislava Petrova–Antonio Tajani",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve NATO kapsamında güvenlik iş birliği.",
+        "sources": [
+          "https://bntnews.bg/news/foreign-ministers-of-bulgaria-and-italy-discuss-security-on-nato-39s-eastern-flank-1428850news.html",
+          "https://nova.bg/news/view/2026/12/22/563826/bulgaria-and-italy-strengthen-cooperation-in-the-field-of-security/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-015",
+    "city": "Hartum",
+    "date": "22–23 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-23",
+    "parties": "Sudan–Güney Sudan | Abdülfettah el-Burhan–Tut Gatluak başkanlığındaki heyet",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Hartum): Abdülfettah el-Burhan–Tut Gatluak başkanlığındaki heyet (Devlet Başkanı – Cumhurbaşkanlığı güvenlik danışmanı). İkili ilişkiler ve ortak güvenlik konuları. · Diğer temas — 22 Aralık 2026 (Hartum): Kamil İdris–Tut Gatluak başkanlığındaki heyet (Başbakan – Cumhurbaşkanlığı güvenlik danışmanı). Barış, güvenlik ve ekonomik iş birliği.",
+    "kind": "İkili",
+    "source": "https://ssbc.gov.ss/news-detail.php?cat=news&id=1166",
+    "lat": 15.5007,
+    "lon": 32.5599,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Hartum",
+        "parties": "Abdülfettah el-Burhan–Tut Gatluak başkanlığındaki heyet",
+        "level": "Devlet Başkanı – Cumhurbaşkanlığı güvenlik danışmanı",
+        "topic": "İkili ilişkiler ve ortak güvenlik konuları.",
+        "sources": [
+          "https://ssbc.gov.ss/news-detail.php?cat=news&id=1166",
+          "https://sudantribune.com/article/322687",
+          "https://www.suna.sd/posts/albrhan-yltky-ofd-gmhory-gnob-alsodan"
+        ],
+        "main": true
+      },
+      {
+        "date": "22 Aralık 2026",
+        "city": "Hartum",
+        "parties": "Kamil İdris–Tut Gatluak başkanlığındaki heyet",
+        "level": "Başbakan – Cumhurbaşkanlığı güvenlik danışmanı",
+        "topic": "Barış, güvenlik ve ekonomik iş birliği.",
+        "sources": [
+          "https://eyeradio.org/south-sudan-sudan-hold-talks-on-peace-security-and-economic-cooperation/"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-075",
+    "city": "Moskova",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Libya–Yemen | Tahir el-Baur–Afrah ez-Zuba",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Moskova): Tahir el-Baur–Afrah ez-Zuba (Dışişleri Bakanı Vekili – Dışişleri Bakanı). İkili ilişkiler ve Yemen’deki gelişmeler.",
+    "kind": "İkili",
+    "source": "https://lana.gov.ly/post.php?id=372735&lang=en",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Tahir el-Baur–Afrah ez-Zuba",
+        "level": "Dışişleri Bakanı Vekili – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve Yemen’deki gelişmeler.",
+        "sources": [
+          "https://lana.gov.ly/post.php?id=372735&lang=en"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-016",
+    "city": "Moskova",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Rusya–Filistin | Sergey Lavrov–Varsen Ağabekyan Şahin",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Moskova): Sergey Lavrov–Varsen Ağabekyan Şahin (Dışişleri Bakanı – Dışişleri Bakanı). Filistin meselesi ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://qna.org.qa/en/news/news-details?date=22%2F12%2F2026&id=russian-palestinian-fms-hold-talks-on-gaza-west-bank-developments",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Varsen Ağabekyan Şahin",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Filistin meselesi ve bölgesel gelişmeler.",
+        "sources": [
+          "https://qna.org.qa/en/news/news-details?date=22%2F12%2F2026&id=russian-palestinian-fms-hold-talks-on-gaza-west-bank-developments",
+          "https://t.me/s/MFARussia?before=34191"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-017",
+    "city": "Moskova",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Rusya–Libya | Sergey Lavrov–Tahir el-Baur",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Moskova): Sergey Lavrov–Tahir el-Baur (Dışişleri Bakanı – Dışişleri Bakanı Vekili). İkili ilişkiler ve Libya'daki siyasi süreç.",
+    "kind": "İkili",
+    "source": "https://lana.gov.ly/post.php?id=372737&lang=en",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Tahir el-Baur",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı Vekili",
+        "topic": "İkili ilişkiler ve Libya'daki siyasi süreç.",
+        "sources": [
+          "https://lana.gov.ly/post.php?id=372737&lang=en",
+          "https://libyaobserver.ly/news/libyan-and-russian-foreign-ministers-discuss-regional-developments"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-018",
+    "city": "Moskova",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Rusya–Sudan | Sergey Lavrov–Muhyiddin Salim",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Moskova): Sergey Lavrov–Muhyiddin Salim (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve Sudan'daki gelişmeler. · Diğer temas — 22 Aralık 2026 (Moskova): Aleksandr Kozlov–Muhyiddin Salim (Doğal kaynaklar bakanı – Dışişleri Bakanı). Ortak hükümet komisyonu, ekonomik iş birliği ve yeniden imar.",
+    "kind": "İkili",
+    "source": "https://www.suna.sd/posts/ozyr-alkhargy-yslm-lafrof-rsal-mn-albrhan-lbotyn-ltaazyz-alaalakat-alsodany-alrosy",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Muhyiddin Salim",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve Sudan'daki gelişmeler.",
+        "sources": [
+          "https://www.suna.sd/posts/ozyr-alkhargy-yslm-lafrof-rsal-mn-albrhan-lbotyn-ltaazyz-alaalakat-alsodany-alrosy",
+          "https://sudantribune.com/article/322652"
+        ],
+        "main": true
+      },
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Aleksandr Kozlov–Muhyiddin Salim",
+        "level": "Doğal kaynaklar bakanı – Dışişleri Bakanı",
+        "topic": "Ortak hükümet komisyonu, ekonomik iş birliği ve yeniden imar.",
+        "sources": [
+          "https://suna.sd/posts/ozyr-alkhargy-yltky-ozyr-almoard-altbyaay-alrosy-ryys-alganb-alrosy-fy-allgn-alhkomy-almshtrk",
+          "https://alahdonline.net/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%88%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%8A%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7/"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-020",
+    "city": "Moskova",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Rusya–Tunus | Sergey Lavrov–Muhammed Ali Nafti",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Moskova): Sergey Lavrov–Muhammed Ali Nafti (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel iş birliği.",
+    "kind": "İkili",
+    "source": "https://afrinz.ru/en/2026/12/russia-and-tunisia-discuss-developing-relations-ahead-of-russian-arab-forum/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Muhammed Ali Nafti",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel iş birliği.",
+        "sources": [
+          "https://afrinz.ru/en/2026/12/russia-and-tunisia-discuss-developing-relations-ahead-of-russian-arab-forum/",
+          "https://www.nampa.org/text/23096342"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-021",
+    "city": "Moskova",
+    "date": "22–24 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-24",
+    "parties": "Rusya–Yemen | Sergey Lavrov–Afrah ez-Zuba",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Moskova): Sergey Lavrov–Afrah ez-Zuba (Dışişleri Bakanı – Dışişleri Bakanı). Yemen'deki gelişmeler ve ikili ilişkiler. · Diğer temas — 24 Aralık 2026 (Moskova): Konstantin Kosaçev–Afrah ez-Zuba (Federasyon Konseyi başkan yardımcısı – Dışişleri Bakanı). İkili diplomatik ilişkiler ve Yemen'deki durum.",
+    "kind": "İkili",
+    "source": "https://www.mofa-ye.org/Pages/42578/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Afrah ez-Zuba",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Yemen'deki gelişmeler ve ikili ilişkiler.",
+        "sources": [
+          "https://www.mofa-ye.org/Pages/42578/",
+          "https://u.aa.com.tr/en/middle-east/russia-calls-for-immediate-halt-to-hostilities-in-yemen/4167407"
+        ],
+        "main": true
+      },
+      {
+        "date": "24 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Konstantin Kosaçev–Afrah ez-Zuba",
+        "level": "Federasyon Konseyi başkan yardımcısı – Dışişleri Bakanı",
+        "topic": "İkili diplomatik ilişkiler ve Yemen'deki durum.",
+        "sources": [
+          "https://www.mofa-ye.org/Pages/42574/",
+          "https://sabanew.net/story/en/158349"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-022",
+    "city": "Palm Beach",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "ABD–İsrail | Donald Trump–Gadi Eisenkot",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Palm Beach): Donald Trump–Gadi Eisenkot (Devlet Başkanı – Başbakan). Suriye ile diyalog, Gazze ve İran konuları.",
+    "kind": "İkili",
+    "source": "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/",
+    "lat": 26.7056,
+    "lon": -80.0364,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Palm Beach",
+        "parties": "Donald Trump–Gadi Eisenkot",
+        "level": "Devlet Başkanı – Başbakan",
+        "topic": "Suriye ile diyalog, Gazze ve İran konuları.",
+        "sources": [
+          "https://www.reuters.com/world/middle-east/israel-open-syria-dialogue-israeli-pm-says-after-meeting-trump-2026-12-23/",
+          "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
+          "https://www.timesofisrael.com/in-first-meeting-trump-lauds-eisenkots-tremendous-victory-says-no-immediate-plan-to-attack-iran/amp/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-023",
+    "city": "Rabat",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Fas–Hindistan | Abdüllatif Ludi–Dhiraj Seth",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Rabat): Abdüllatif Ludi–Dhiraj Seth (SB (savunmadan sorumlu delege bakan) – Kara Kuvvetleri Komutanı). Savunma iş birliği.",
+    "kind": "İkili",
+    "source": "https://apanews.net/india-army-chief-meets-moroccos-defence-minister-in-rabat/",
+    "lat": 34.0209,
+    "lon": -6.8416,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Rabat",
+        "parties": "Abdüllatif Ludi–Dhiraj Seth",
+        "level": "SB (savunmadan sorumlu delege bakan) – Kara Kuvvetleri Komutanı",
+        "topic": "Savunma iş birliği.",
+        "sources": [
+          "https://apanews.net/india-army-chief-meets-moroccos-defence-minister-in-rabat/",
+          "https://theprint.in/india/india-morocco-explore-avenues-to-enhance-military-defence-ties/3134613/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-024",
+    "city": "Tiflis",
+    "date": "22 Aralık 2026",
+    "start_date": "2026-12-22",
+    "end_date": "2026-12-22",
+    "parties": "Gürcistan–Türkiye–Azerbaycan | Maka Botçorişvili–Fuat Oktay–Samad Seyidov",
+    "topic": "Ana görüşme — 22 Aralık 2026 (Tiflis): Maka Botçorişvili–Fuat Oktay–Samad Seyidov (Dışişleri Bakanı – Meclis dış ilişkiler komisyonu başkanları). Üçlü bölgesel ve parlamentolar arası iş birliği.",
+    "kind": "Çok taraflı",
+    "source": "https://mfa.gov.ge/en/news/116862-saqartvelos-sagareo-saqmeta-ministri-maka-botchorishvili-azerbaijanis-respublikis-mili-mejlisis-saga",
+    "lat": 41.7151,
+    "lon": 44.8271,
+    "contacts": [
+      {
+        "date": "22 Aralık 2026",
+        "city": "Tiflis",
+        "parties": "Maka Botçorişvili–Fuat Oktay–Samad Seyidov",
+        "level": "Dışişleri Bakanı – Meclis dış ilişkiler komisyonu başkanları",
+        "topic": "Üçlü bölgesel ve parlamentolar arası iş birliği.",
+        "sources": [
+          "https://mfa.gov.ge/en/news/116862-saqartvelos-sagareo-saqmeta-ministri-maka-botchorishvili-azerbaijanis-respublikis-mili-mejlisis-saga",
+          "https://1tv.ge/lang/en/news/fm-botchorishvili-meets-foreign-affairs-committee-chairs-from-azerbaijan-and-turkiye/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-025",
+    "city": "Baabda",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "İtalya–Lübnan | Guido Crosetto–Joseph Avn",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Baabda): Guido Crosetto–Joseph Avn (Savunma Bakanı – Devlet Başkanı). Lübnan'ın güvenliği ve savunma iş birliği.",
+    "kind": "İkili",
+    "source": "https://sana.sy/en/middle-east/2371102/",
+    "lat": 33.8339,
+    "lon": 35.5448,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Baabda",
+        "parties": "Guido Crosetto–Joseph Avn",
+        "level": "Savunma Bakanı – Devlet Başkanı",
+        "topic": "Lübnan'ın güvenliği ve savunma iş birliği.",
+        "sources": [
+          "https://sana.sy/en/middle-east/2371102/",
+          "https://u.aa.com.tr/en/middle-east/lebanon-welcomes-italy-s-readiness-to-support-post-unifil-security-arrangements/4169016"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-027",
+    "city": "Manama",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "BAE–Bahreyn | Abdullah bin Zayid–Kral Hamed bin İsa Al Halife",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Manama): Abdullah bin Zayid–Kral Hamed bin İsa Al Halife (Dışişleri Bakanı – Devlet Başkanı). İkili ilişkiler ve bölgesel gelişmeler. · Diğer temas — 23 Aralık 2026 (Riffa): Abdullah bin Zayid–Selman bin Hamed Al Halife (Dışişleri Bakanı – Başbakan). İkili stratejik ortaklık. · Diğer temas — 23 Aralık 2026 (Manama): Abdullah bin Zayid–Abdüllatif ez-Zeyani (Dışişleri Bakanı – Dışişleri Bakanı). Ortak komite toplantısı ve ikili iş birliği.",
+    "kind": "İkili",
+    "source": "https://www.wam.ae/en/article/17l88rd-king-bahrain-receives-abdullah-bin-zayed",
+    "lat": 26.2235,
+    "lon": 50.5876,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Manama",
+        "parties": "Abdullah bin Zayid–Kral Hamed bin İsa Al Halife",
+        "level": "Dışişleri Bakanı – Devlet Başkanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.wam.ae/en/article/17l88rd-king-bahrain-receives-abdullah-bin-zayed",
+          "https://en.aletihad.ae/news/uae/4713773/king-of-bahrain-receives-abdullah-bin-zayed"
+        ],
+        "main": true
+      },
+      {
+        "date": "23 Aralık 2026",
+        "city": "Riffa",
+        "parties": "Abdullah bin Zayid–Selman bin Hamed Al Halife",
+        "level": "Dışişleri Bakanı – Başbakan",
+        "topic": "İkili stratejik ortaklık.",
+        "sources": [
+          "https://www.crownprince.bh/en/news/105667/",
+          "https://www.mofa.gov.ae/en/mediahub/news/2026/12/23/bin-zayed-manama",
+          "https://www.newsofbahrain.com/en/article/hrh-meets-uae-deputy-pm-to-strengthen-bilateral-ties"
+        ],
+        "main": false
+      },
+      {
+        "date": "23 Aralık 2026",
+        "city": "Manama",
+        "parties": "Abdullah bin Zayid–Abdüllatif ez-Zeyani",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Ortak komite toplantısı ve ikili iş birliği.",
+        "sources": [
+          "https://www.thenationalnews.com/news/uae/2026/12/23/uae-and-bahrain-strengthen-strategic-partnership-as-eight-agreements-signed/",
+          "https://www.mofa.gov.ae/en/mediahub/news/2026/12/23/uae-bahraini-foreign-minister"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-029",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "7. Rusya–Arap İş Birliği Forumu Bakanlar Toplantısı | Rusya ve Arap Birliği ülkeleri",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Rusya ve Arap Birliği ülkeleri (DB düzeyinde çok taraflı forum). Gazze, bölgesel krizler, siyasi ve ekonomik iş birliği.",
+    "kind": "Çok taraflı",
+    "source": "https://sis.gov.eg/en/media-center/events/egypts-participation-in-the-seventh-ministerial-session-of-the-russian-arab-cooperation-forum-racf-in-moscow/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Rusya ve Arap Birliği ülkeleri",
+        "level": "DB düzeyinde çok taraflı forum",
+        "topic": "Gazze, bölgesel krizler, siyasi ve ekonomik iş birliği.",
+        "sources": [
+          "https://sis.gov.eg/en/media-center/events/egypts-participation-in-the-seventh-ministerial-session-of-the-russian-arab-cooperation-forum-racf-in-moscow/",
+          "https://sonna.so/en/article/Somalia-Participates-in-the-Russian-Arab-Cooperation-Forum-in-Moscow",
+          "https://sana.sy/en/politics/2371039/",
+          "https://english.ahram.org.eg/NewsContent/1/1234/586573/Egypt/Foreign-Affairs/Palestinian-cause-our-top-priority%2C-Arab-security-.aspx"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-030",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Irak–Umman | Fuad Hüseyin–Bedr el-Buseydi",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Fuad Hüseyin–Bedr el-Buseydi (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69384/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Fuad Hüseyin–Bedr el-Buseydi",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.fm.gov.om/en/69384/",
+          "https://www.channel8.com/english/news/ec5e06d4-ea10-44f2-ae7d-8ddd15a5de81"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-031",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Arap Birliği | Bedr Abdülati–Nebil Fehmi",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Nebil Fehmi (Dışişleri Bakanı – Arap Birliği genel sekreteri). Filistin, Sudan ve Libya dâhil bölgesel krizler.",
+    "kind": "İkili",
+    "source": "https://www.egypttoday.com/Article/1/151283/FM-discusses-situation-in-Palestine-Sudan-Libya-with-Secretary-General",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Nebil Fehmi",
+        "level": "Dışişleri Bakanı – Arap Birliği genel sekreteri",
+        "topic": "Filistin, Sudan ve Libya dâhil bölgesel krizler.",
+        "sources": [
+          "https://www.egypttoday.com/Article/1/151283/FM-discusses-situation-in-Palestine-Sudan-Libya-with-Secretary-General"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-032",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Cezayir | Bedr Abdülati–Ahmed Attaf",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Ahmed Attaf (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel konular.",
+    "kind": "İkili",
+    "source": "https://www.aps.dz/en/algeria/national-news/my1j5lew-attaf-holds-bilateral-meeting-with-egyptian-counterpart-in-moscow",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Ahmed Attaf",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel konular.",
+        "sources": [
+          "https://www.aps.dz/en/algeria/national-news/my1j5lew-attaf-holds-bilateral-meeting-with-egyptian-counterpart-in-moscow",
+          "https://egyptian-gazette.com/egypt/egypt-algeria-fms-discuss-bilateral-ties-regional-issues/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-033",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Irak | Bedr Abdülati–Fuad Hüseyin",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Fuad Hüseyin (Dışişleri Bakanı – Dışişleri Bakanı). Bölgesel gelişmeler ve ortak Arap tutumları.",
+    "kind": "İkili",
+    "source": "https://www.mfa.gov.eg/ar/Ministers/Details/ForeignMinisterMeetings/8711",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Fuad Hüseyin",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Bölgesel gelişmeler ve ortak Arap tutumları.",
+        "sources": [
+          "https://www.mfa.gov.eg/ar/Ministers/Details/ForeignMinisterMeetings/8711",
+          "https://qna.org.qa/en/news/news-details?date=23%2F12%2F2026&id=iraq-egypt-fms-discuss-regional-and-international-developments",
+          "https://english.ahram.org.eg/NewsContent/1/1234/586581/Egypt/Foreign-Affairs/Egypt-FM-discusses-Middle-East-crises-with-Russian.aspx"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-034",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Libya | Bedr Abdülati–Tahir el-Baur",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Tahir el-Baur (Dışişleri Bakanı – Dışişleri Bakanı Vekili). Libya'daki siyasi süreç ve ikili ilişkiler.",
+    "kind": "İkili",
+    "source": "https://lana.gov.ly/post.php?id=372824&lang=en",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Tahir el-Baur",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı Vekili",
+        "topic": "Libya'daki siyasi süreç ve ikili ilişkiler.",
+        "sources": [
+          "https://lana.gov.ly/post.php?id=372824&lang=en",
+          "https://mena.org.eg/ar/news/open-fm-affirms-egypts-support-c3bcca05-73db-48e2-bb15-bb35e9be2d38"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-035",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Lübnan | Bedr Abdülati–Yusuf Recci",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Yusuf Recci (Dışişleri Bakanı – Dışişleri Bakanı). Lübnan'daki gelişmeler ve ikili ilişkiler.",
+    "kind": "İkili",
+    "source": "https://mena.org.eg/ar/news/open-egypt-reaffirms-support-lebanons-1886dbfa-9966-4df5-ae56-9843de392a6e",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Yusuf Recci",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Lübnan'daki gelişmeler ve ikili ilişkiler.",
+        "sources": [
+          "https://mena.org.eg/ar/news/open-egypt-reaffirms-support-lebanons-1886dbfa-9966-4df5-ae56-9843de392a6e",
+          "https://egyptian-gazette.com/egypt/egypt-reiterates-firm-support-for-lebanons-security-stability/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-036",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Tunus | Bedr Abdülati–Muhammed Ali Nafti",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Muhammed Ali Nafti (Dışişleri Bakanı – Dışişleri Bakanı). Forum marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://english.ahram.org.eg/NewsContent/1/1234/586581/Egypt/Foreign-Affairs/Egypt-FM-discusses-Middle-East-crises-with-Russian.aspx",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Muhammed Ali Nafti",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Forum marjında ikili görüşme.",
+        "sources": [
+          "https://english.ahram.org.eg/NewsContent/1/1234/586581/Egypt/Foreign-Affairs/Egypt-FM-discusses-Middle-East-crises-with-Russian.aspx"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-037",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Umman | Bedr Abdülati–Bedr el-Buseydi",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Bedr el-Buseydi (Dışişleri Bakanı – Dışişleri Bakanı). Forum marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69384/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Bedr el-Buseydi",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Forum marjında ikili görüşme.",
+        "sources": [
+          "https://www.fm.gov.om/en/69384/",
+          "https://english.ahram.org.eg/NewsContent/1/1234/586581/Egypt/Foreign-Affairs/Egypt-FM-discusses-Middle-East-crises-with-Russian.aspx"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-038",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Mısır–Yemen | Bedr Abdülati–Afrah ez-Zuba",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr Abdülati–Afrah ez-Zuba (Dışişleri Bakanı – Dışişleri Bakanı). Yemen'deki gelişmeler ve bölgesel güvenlik.",
+    "kind": "İkili",
+    "source": "https://www.mofa-ye.org/Pages/42576/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr Abdülati–Afrah ez-Zuba",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Yemen'deki gelişmeler ve bölgesel güvenlik.",
+        "sources": [
+          "https://www.mofa-ye.org/Pages/42576/",
+          "https://egyptian-gazette.com/egypt/egypt-yemen-call-for-safeguarding-red-sea-maritime-navigation/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-039",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Cezayir | Sergey Lavrov–Ahmed Attaf",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Ahmed Attaf (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.aps.dz/en/algeria/national-news/my01zitp-attaf-meets-with-russian-counterpart-in-moscow",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Ahmed Attaf",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.aps.dz/en/algeria/national-news/my01zitp-attaf-meets-with-russian-counterpart-in-moscow",
+          "https://www.aa.com.tr/en/world/russian-foreign-minister-meets-algerian-egyptian-counterparts-in-moscow/4168643"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-040",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Irak | Sergey Lavrov–Fuad Hüseyin",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Fuad Hüseyin (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.aa.com.tr/en/middle-east/russia-iraq-urge-diplomatic-efforts-to-prevent-renewed-fighting-in-persian-gulf/4169157",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Fuad Hüseyin",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.aa.com.tr/en/middle-east/russia-iraq-urge-diplomatic-efforts-to-prevent-renewed-fighting-in-persian-gulf/4169157",
+          "https://bulletin.observer/documents/5170"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-041",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Lübnan | Sergey Lavrov–Yusuf Recci",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Yusuf Recci (Dışişleri Bakanı – Dışişleri Bakanı). Forum marjında ikili görüşme.",
+    "kind": "İkili",
+    "source": "https://t.me/s/MFARussia?before=34194",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Yusuf Recci",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Forum marjında ikili görüşme.",
+        "sources": [
+          "https://t.me/s/MFARussia?before=34194"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-042",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Mısır | Sergey Lavrov–Bedr Abdülati",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Bedr Abdülati (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel krizler. · Diğer temas — 23 Aralık 2026 (Moskova): Sergey Şoygu–Bedr Abdülati (Güvenlik Konseyi sekreteri – Dışişleri Bakanı). Güvenlik ve stratejik iş birliği.",
+    "kind": "İkili",
+    "source": "https://sis.gov.eg/en/media-center/news/egyptian-russian-foreign-ministers-discuss-bilateral-ties-regional-developments/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Bedr Abdülati",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel krizler.",
+        "sources": [
+          "https://sis.gov.eg/en/media-center/news/egyptian-russian-foreign-ministers-discuss-bilateral-ties-regional-developments/",
+          "https://english.ahram.org.eg/NewsContent/1/1234/586581/Egypt/Foreign-Affairs/Egypt-FM-discusses-Middle-East-crises-with-Russian.aspx"
+        ],
+        "main": true
+      },
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Şoygu–Bedr Abdülati",
+        "level": "Güvenlik Konseyi sekreteri – Dışişleri Bakanı",
+        "topic": "Güvenlik ve stratejik iş birliği.",
+        "sources": [
+          "https://mena.org.eg/ar/news/open-fm-russian-security-council-89df402a-e443-4d6d-a27f-552b46a367aa",
+          "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586611"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-044",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Somali | Sergey Lavrov–Abdisalam Abdi Ali",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Abdisalam Abdi Ali (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve iş birliği.",
+    "kind": "İkili",
+    "source": "https://afrinz.ru/en/2026/12/lavrov-and-somali-foreign-minister-discuss-expanding-economic-ties/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Abdisalam Abdi Ali",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve iş birliği.",
+        "sources": [
+          "https://afrinz.ru/en/2026/12/lavrov-and-somali-foreign-minister-discuss-expanding-economic-ties/",
+          "https://t.me/s/mfarussia?before=34236"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-045",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Suriye | Sergey Lavrov–Esad Hasan Şeybani",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Esad Hasan Şeybani (Dışişleri Bakanı – Dışişleri Bakanı). Suriye'deki gelişmeler ve diplomatik ilişkiler.",
+    "kind": "İkili",
+    "source": "https://sana.sy/en/politics/2371095/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Esad Hasan Şeybani",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Suriye'deki gelişmeler ve diplomatik ilişkiler.",
+        "sources": [
+          "https://sana.sy/en/politics/2371095/",
+          "https://npasyria.com/en/144872/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-046",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Rusya–Umman | Sergey Lavrov–Bedr el-Buseydi",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Sergey Lavrov–Bedr el-Buseydi (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel güvenlik.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69432/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Sergey Lavrov–Bedr el-Buseydi",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel güvenlik.",
+        "sources": [
+          "https://www.fm.gov.om/en/69432/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-047",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Suudi Arabistan–Libya | Velid el-Hureyci–Tahir el-Baur",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Velid el-Hureyci–Tahir el-Baur (DB yardımcısı – Dışişleri Bakanı Vekili). İkili ilişkiler ve ortak konular.",
+    "kind": "İkili",
+    "source": "https://www.spa.gov.sa/en/N2763692",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Velid el-Hureyci–Tahir el-Baur",
+        "level": "DB yardımcısı – Dışişleri Bakanı Vekili",
+        "topic": "İkili ilişkiler ve ortak konular.",
+        "sources": [
+          "https://www.spa.gov.sa/en/N2763692"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-048",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Suudi Arabistan–Somali | Velid el-Hureyci–Abdisalam Abdi Ali",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Velid el-Hureyci–Abdisalam Abdi Ali (DB yardımcısı – Dışişleri Bakanı). İkili ilişkiler ve ortak konular.",
+    "kind": "İkili",
+    "source": "https://oananews.com/index.php/node/716502",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Velid el-Hureyci–Abdisalam Abdi Ali",
+        "level": "DB yardımcısı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve ortak konular.",
+        "sources": [
+          "https://oananews.com/index.php/node/716502"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-049",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Suudi Arabistan–Sudan | Velid el-Hureyci–Muhyiddin Salim",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Velid el-Hureyci–Muhyiddin Salim (DB yardımcısı – Dışişleri Bakanı). İkili ilişkiler ve Sudan'daki gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.spa.gov.sa/en/N2763688",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Velid el-Hureyci–Muhyiddin Salim",
+        "level": "DB yardımcısı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve Sudan'daki gelişmeler.",
+        "sources": [
+          "https://www.spa.gov.sa/en/N2763688"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-050",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Umman–Arap Birliği | Bedr el-Buseydi–Nebil Fehmi",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr el-Buseydi–Nebil Fehmi (Dışişleri Bakanı – Arap Birliği genel sekreteri). Arap Birliği ile bölgesel koordinasyon.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69384/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr el-Buseydi–Nebil Fehmi",
+        "level": "Dışişleri Bakanı – Arap Birliği genel sekreteri",
+        "topic": "Arap Birliği ile bölgesel koordinasyon.",
+        "sources": [
+          "https://www.fm.gov.om/en/69384/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-051",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Umman–Filistin | Bedr el-Buseydi–Varsen Ağabekyan Şahin",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr el-Buseydi–Varsen Ağabekyan Şahin (Dışişleri Bakanı – Dışişleri Bakanı). Gazze'de ateşkes, insani yardım ve Filistin meselesi.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69384/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr el-Buseydi–Varsen Ağabekyan Şahin",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Gazze'de ateşkes, insani yardım ve Filistin meselesi.",
+        "sources": [
+          "https://www.fm.gov.om/en/69384/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-052",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Umman–Libya | Bedr el-Buseydi–Tahir el-Baur",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr el-Buseydi–Tahir el-Baur (Dışişleri Bakanı – Dışişleri Bakanı Vekili). Enerji, ticaret, yatırım ve Libya'daki gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69384/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr el-Buseydi–Tahir el-Baur",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı Vekili",
+        "topic": "Enerji, ticaret, yatırım ve Libya'daki gelişmeler.",
+        "sources": [
+          "https://www.fm.gov.om/en/69384/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-053",
+    "city": "Moskova",
+    "date": "23 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-23",
+    "parties": "Umman–Tunus | Bedr el-Buseydi–Muhammed Ali Nafti",
+    "topic": "Ana görüşme — 23 Aralık 2026 (Moskova): Bedr el-Buseydi–Muhammed Ali Nafti (Dışişleri Bakanı – Dışişleri Bakanı). Ticaret, yatırım ve bölgesel koordinasyon.",
+    "kind": "İkili",
+    "source": "https://www.fm.gov.om/en/69384/",
+    "lat": 55.7558,
+    "lon": 37.6173,
+    "contacts": [
+      {
+        "date": "23 Aralık 2026",
+        "city": "Moskova",
+        "parties": "Bedr el-Buseydi–Muhammed Ali Nafti",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Ticaret, yatırım ve bölgesel koordinasyon.",
+        "sources": [
+          "https://www.fm.gov.om/en/69384/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-055",
+    "city": "Tiflis",
+    "date": "23–24 Aralık 2026",
+    "start_date": "2026-12-23",
+    "end_date": "2026-12-24",
+    "parties": "Gürcistan–Japonya | İrakli Kobahidze–Yasutaka Nakasone",
+    "topic": "Ana görüşme — 24 Aralık 2026 (Tiflis): İrakli Kobahidze–Yasutaka Nakasone (Başbakan – Dışişleri devlet bakanı (bakan yardımcısı düzeyi)). İkili ilişkiler ve ekonomik iş birliği. · Diğer temas — 23 Aralık 2026 (Tiflis): Maka Botçorişvili–Yasutaka Nakasone (Dışişleri Bakanı – Dışişleri devlet bakanı (bakan yardımcısı düzeyi)). İkili ilişkiler ve diplomatik iş birliği.",
+    "kind": "İkili",
+    "source": "https://1tv.ge/lang/en/news/pm-meets-state-minister-for-foreign-affairs-of-japan/",
+    "lat": 41.7151,
+    "lon": 44.8271,
+    "contacts": [
+      {
+        "date": "24 Aralık 2026",
+        "city": "Tiflis",
+        "parties": "İrakli Kobahidze–Yasutaka Nakasone",
+        "level": "Başbakan – Dışişleri devlet bakanı (bakan yardımcısı düzeyi)",
+        "topic": "İkili ilişkiler ve ekonomik iş birliği.",
+        "sources": [
+          "https://1tv.ge/lang/en/news/pm-meets-state-minister-for-foreign-affairs-of-japan/"
+        ],
+        "main": true
+      },
+      {
+        "date": "23 Aralık 2026",
+        "city": "Tiflis",
+        "parties": "Maka Botçorişvili–Yasutaka Nakasone",
+        "level": "Dışişleri Bakanı – Dışişleri devlet bakanı (bakan yardımcısı düzeyi)",
+        "topic": "İkili ilişkiler ve diplomatik iş birliği.",
+        "sources": [
+          "https://mfa.gov.ge/en/news/119752-maka-botchorishvili-iaponiis-sagareo-urtiertobata-sakitkhebshi-sakhelmtsipho-ministrs-iasutaka-nakas",
+          "https://1tv.ge/lang/en/news/fm-meets-japanese-state-minister-for-foreign-affairs/"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-074",
+    "city": "Ankara",
+    "date": "24 Aralık 2026",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "parties": "Türkiye–Ukrayna | Hakan Fidan–Rüstem Umerov",
+    "topic": "Ana görüşme — 24 Aralık 2026 (Ankara): Hakan Fidan–Rüstem Umerov (Dışişleri Bakanı – İstihbarat Başkanı). Yüz yüze görüşme; gündem ayrıntıları açıklanmadı.",
+    "kind": "İkili",
+    "source": "https://www.mfa.gov.tr/sayin-bakanimizin-ukrayna-dis-istihbarat-servisi-baskani-rustem-umerov-ile-gorusmesi-24-aralik-2026-ankara.en.mfa",
+    "lat": 39.9334,
+    "lon": 32.8597,
+    "contacts": [
+      {
+        "date": "24 Aralık 2026",
+        "city": "Ankara",
+        "parties": "Hakan Fidan–Rüstem Umerov",
+        "level": "Dışişleri Bakanı – İstihbarat Başkanı",
+        "topic": "Yüz yüze görüşme; gündem ayrıntıları açıklanmadı.",
+        "sources": [
+          "https://www.mfa.gov.tr/sayin-bakanimizin-ukrayna-dis-istihbarat-servisi-baskani-rustem-umerov-ile-gorusmesi-24-aralik-2026-ankara.en.mfa",
+          "https://www.dha.com.tr/politika/bakan-fidan-ukrayna-dis-istihbarat-servisi-baskani-umerov-ile-gorustu-3006581"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-059",
+    "city": "Pekin",
+    "date": "24 Aralık 2026",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "parties": "Çin–Suudi Arabistan | Dong Jun–Halid bin Selman",
+    "topic": "Ana görüşme — 24 Aralık 2026 (Pekin): Dong Jun–Halid bin Selman (Savunma Bakanı – Savunma Bakanı). Askerî ilişkiler ve savunma iş birliği. · Diğer temas — 24 Aralık 2026 (Pekin): Han Zheng–Halid bin Selman (Cumhurbaşkanı yardımcısı – Savunma Bakanı). İkili stratejik ortaklık ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.spa.gov.sa/en/N2764619",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "contacts": [
+      {
+        "date": "24 Aralık 2026",
+        "city": "Pekin",
+        "parties": "Dong Jun–Halid bin Selman",
+        "level": "Savunma Bakanı – Savunma Bakanı",
+        "topic": "Askerî ilişkiler ve savunma iş birliği.",
+        "sources": [
+          "https://www.spa.gov.sa/en/N2764619",
+          "https://www.reuters.com/world/china/china-calls-stronger-military-ties-saudi-defence-minister-visits-beijing-2026-12-24/"
+        ],
+        "main": true
+      },
+      {
+        "date": "24 Aralık 2026",
+        "city": "Pekin",
+        "parties": "Han Zheng–Halid bin Selman",
+        "level": "Cumhurbaşkanı yardımcısı – Savunma Bakanı",
+        "topic": "İkili stratejik ortaklık ve bölgesel gelişmeler.",
+        "sources": [
+          "https://www.spa.gov.sa/en/N2764617",
+          "https://mobil.aa.com.tr/en/asia-pacific/saudi-defense-minister-arrives-in-china-for-official-visit/4169289"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-061",
+    "city": "Taşkent",
+    "date": "24 Aralık 2026",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "parties": "Özbekistan–İran | Şevket Mirziyoyev–Abbas Arakçi",
+    "topic": "Ana görüşme — 24 Aralık 2026 (Taşkent): Şevket Mirziyoyev–Abbas Arakçi (Devlet Başkanı – Dışişleri Bakanı). İkili ilişkiler, ticaret ve ulaştırma bağlantıları. · Diğer temas — 24 Aralık 2026 (Taşkent): Bahtiyar Saidov–Abbas Arakçi (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve bölgesel gelişmeler.",
+    "kind": "İkili",
+    "source": "https://uza.uz/en/posts/president-of-uzbekistan-receives-the-minister-of-foreign-affairs-of-iran_963851",
+    "lat": 41.2995,
+    "lon": 69.2401,
+    "contacts": [
+      {
+        "date": "24 Aralık 2026",
+        "city": "Taşkent",
+        "parties": "Şevket Mirziyoyev–Abbas Arakçi",
+        "level": "Devlet Başkanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler, ticaret ve ulaştırma bağlantıları.",
+        "sources": [
+          "https://uza.uz/en/posts/president-of-uzbekistan-receives-the-minister-of-foreign-affairs-of-iran_963851",
+          "https://tasnimnews.ir/en/news/2026/12/25/3780445/iran-hails-uzbekistan-for-support-during-us-israeli-war-of-aggression"
+        ],
+        "main": true
+      },
+      {
+        "date": "24 Aralık 2026",
+        "city": "Taşkent",
+        "parties": "Bahtiyar Saidov–Abbas Arakçi",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve bölgesel gelişmeler.",
+        "sources": [
+          "https://pakistan.mfa.uz/en/news/minister-of-foreign-affairs-of-uzbekistan-met-with-minister-of-foreign-affairs-of-iran",
+          "https://www.iranintl.com/en/202612246287"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-063",
+    "city": "Tel Aviv",
+    "date": "24 Aralık 2026",
+    "start_date": "2026-12-24",
+    "end_date": "2026-12-24",
+    "parties": "İsrail–İtalya | Avigdor Liberman–Guido Crosetto",
+    "topic": "Ana görüşme — 24 Aralık 2026 (Tel Aviv): Avigdor Liberman–Guido Crosetto (Savunma Bakanı – Savunma Bakanı). Savunma ilişkileri ve bölgesel güvenlik.",
+    "kind": "İkili",
+    "source": "https://www.i24news.tv/en/news/israel/defense/artc-signs-that-give-hope-dm-liberman-meets-with-his-italian-counterpart-in-tel-aviv-pledges-gaza-aid",
+    "lat": 32.0853,
+    "lon": 34.7818,
+    "contacts": [
+      {
+        "date": "24 Aralık 2026",
+        "city": "Tel Aviv",
+        "parties": "Avigdor Liberman–Guido Crosetto",
+        "level": "Savunma Bakanı – Savunma Bakanı",
+        "topic": "Savunma ilişkileri ve bölgesel güvenlik.",
+        "sources": [
+          "https://www.i24news.tv/en/news/israel/defense/artc-signs-that-give-hope-dm-liberman-meets-with-his-italian-counterpart-in-tel-aviv-pledges-gaza-aid",
+          "https://www.agenzianova.com/en/news/Crosetto-meets-with-his-Israeli-counterpart-in-Tel-Aviv-at-the-regional-security-center/"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-065",
+    "city": "Erivan",
+    "date": "25 Aralık 2026",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "parties": "Ermenistan–Japonya | Nikol Paşinyan–Yasutaka Nakasone",
+    "topic": "Ana görüşme — 25 Aralık 2026 (Erivan): Nikol Paşinyan–Yasutaka Nakasone (Başbakan – Dışişleri devlet bakanı (bakan yardımcısı düzeyi)). İkili ilişkiler ve iş birliği.",
+    "kind": "İkili",
+    "source": "https://www.primeminister.am/en/press-release/item/2026/12/25/Nikol-Pashinyan-meeting/",
+    "lat": 40.1792,
+    "lon": 44.4991,
+    "contacts": [
+      {
+        "date": "25 Aralık 2026",
+        "city": "Erivan",
+        "parties": "Nikol Paşinyan–Yasutaka Nakasone",
+        "level": "Başbakan – Dışişleri devlet bakanı (bakan yardımcısı düzeyi)",
+        "topic": "İkili ilişkiler ve iş birliği.",
+        "sources": [
+          "https://www.primeminister.am/en/press-release/item/2026/12/25/Nikol-Pashinyan-meeting/",
+          "https://armenpress.am/en/article/1269294"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-066",
+    "city": "Tiflis",
+    "date": "25 Aralık 2026",
+    "start_date": "2026-12-25",
+    "end_date": "2026-12-25",
+    "parties": "Ermenistan–Gürcistan | Ararat Mirzoyan–Miheil Kavelaşvili",
+    "topic": "Ana görüşme — 25 Aralık 2026 (Tiflis): Ararat Mirzoyan–Miheil Kavelaşvili (Dışişleri Bakanı – Devlet Başkanı). Stratejik ortaklık ve ikili iş birliği. · Diğer temas — 25 Aralık 2026 (Tiflis): Ararat Mirzoyan–Maka Botçorişvili (Dışişleri Bakanı – Dışişleri Bakanı). Stratejik ortaklık ve Güney Kafkasya'da ulaştırma bağlantıları.",
+    "kind": "İkili",
+    "source": "https://armenpress.am/en/article/1269330",
+    "lat": 41.7151,
+    "lon": 44.8271,
+    "contacts": [
+      {
+        "date": "25 Aralık 2026",
+        "city": "Tiflis",
+        "parties": "Ararat Mirzoyan–Miheil Kavelaşvili",
+        "level": "Dışişleri Bakanı – Devlet Başkanı",
+        "topic": "Stratejik ortaklık ve ikili iş birliği.",
+        "sources": [
+          "https://armenpress.am/en/article/1269330"
+        ],
+        "main": true
+      },
+      {
+        "date": "25 Aralık 2026",
+        "city": "Tiflis",
+        "parties": "Ararat Mirzoyan–Maka Botçorişvili",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Stratejik ortaklık ve Güney Kafkasya'da ulaştırma bağlantıları.",
+        "sources": [
+          "https://www.mfa.am/hy/press-conference/2026/12/25/Mirzoyan_Botchorishvili/14382",
+          "https://1tv.ge/lang/en/news/armenian-fm-i-briefed-maka-botchorishvili-on-the-trump-route-project-and-we-noted-that-projects-in-armenia-and-georgia-will-develop-the-south-caucasus/"
+        ],
+        "main": false
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-070",
+    "city": "Cezayir",
+    "date": "26 Aralık 2026",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "parties": "Cezayir–Nijer | Ahmed Attaf–Bakary Yaou Sangaré",
+    "topic": "Ana görüşme — 26 Aralık 2026 (Cezayir): Ahmed Attaf–Bakary Yaou Sangaré (Dışişleri Bakanı – Dışişleri Bakanı). İkili görüşme ve Sahel'deki gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.aps.dz/en/algeria/national-news/my4slgz2-attaf-meets-chadian-and-nigerien-counterparts",
+    "lat": 36.7538,
+    "lon": 3.0588,
+    "contacts": [
+      {
+        "date": "26 Aralık 2026",
+        "city": "Cezayir",
+        "parties": "Ahmed Attaf–Bakary Yaou Sangaré",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili görüşme ve Sahel'deki gelişmeler.",
+        "sources": [
+          "https://www.aps.dz/en/algeria/national-news/my4slgz2-attaf-meets-chadian-and-nigerien-counterparts",
+          "https://www.elkhabar.com/fr/nation/une-nouvelle-initiative-algerienne-au-sahel-266267"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-068",
+    "city": "Cezayir",
+    "date": "26 Aralık 2026",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-26",
+    "parties": "Cezayir–Çad | Ahmed Attaf–Ahmed Kogri",
+    "topic": "Ana görüşme — 26 Aralık 2026 (Cezayir): Ahmed Attaf–Ahmed Kogri (Dışişleri Bakanı – Dışişleri Bakanı). İkili görüşme ve Sahel'deki gelişmeler.",
+    "kind": "İkili",
+    "source": "https://www.aps.dz/en/algeria/national-news/my4slgz2-attaf-meets-chadian-and-nigerien-counterparts",
+    "lat": 36.7538,
+    "lon": 3.0588,
+    "contacts": [
+      {
+        "date": "26 Aralık 2026",
+        "city": "Cezayir",
+        "parties": "Ahmed Attaf–Ahmed Kogri",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili görüşme ve Sahel'deki gelişmeler.",
+        "sources": [
+          "https://www.aps.dz/en/algeria/national-news/my4slgz2-attaf-meets-chadian-and-nigerien-counterparts",
+          "https://www.elkhabar.com/fr/nation/une-nouvelle-initiative-algerienne-au-sahel-266267"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-069",
+    "city": "Cezayir",
+    "date": "26–27 Aralık 2026",
+    "start_date": "2026-12-26",
+    "end_date": "2026-12-27",
+    "parties": "Cezayir–Çad–Nijer | Üçlü Dışişleri Bakanları Toplantısı",
+    "topic": "Ana görüşme — 26–27 Aralık 2026 (Cezayir): Üçlü Dışişleri Bakanları Toplantısı (DB düzeyinde üçlü toplantı). Sahel bölgesinde güvenlik, istikrar ve ortak iş birliği.",
+    "kind": "Çok taraflı",
+    "source": "https://www.aps.dz/fr/algerie/actualite-nationale/my5tfjss-les-entretiens-entre-les-mae-de-l-algerie-du-tchad-et-du-niger-se-poursuivent-pour-la-deuxieme-journee-consecutive",
+    "lat": 36.7538,
+    "lon": 3.0588,
+    "contacts": [
+      {
+        "date": "26–27 Aralık 2026",
+        "city": "Cezayir",
+        "parties": "Üçlü Dışişleri Bakanları Toplantısı",
+        "level": "DB düzeyinde üçlü toplantı",
+        "topic": "Sahel bölgesinde güvenlik, istikrar ve ortak iş birliği.",
+        "sources": [
+          "https://www.aps.dz/fr/algerie/actualite-nationale/my5tfjss-les-entretiens-entre-les-mae-de-l-algerie-du-tchad-et-du-niger-se-poursuivent-pour-la-deuxieme-journee-consecutive"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-071",
+    "city": "Manama",
+    "date": "27 Aralık 2026",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-27",
+    "parties": "Mısır–Bahreyn | Mustafa Medbuli–Selman bin Hamed Al Halife",
+    "topic": "Ana görüşme — 27 Aralık 2026 (Manama): Mustafa Medbuli–Selman bin Hamed Al Halife (Başbakan – Başbakan). İkili ilişkiler ve ekonomik iş birliği.",
+    "kind": "İkili",
+    "source": "https://www.wam.ae/en/article/c3yo6m1-bahrain-egypt-sign-cooperation-agreements",
+    "lat": 26.2235,
+    "lon": 50.5876,
+    "contacts": [
+      {
+        "date": "27 Aralık 2026",
+        "city": "Manama",
+        "parties": "Mustafa Medbuli–Selman bin Hamed Al Halife",
+        "level": "Başbakan – Başbakan",
+        "topic": "İkili ilişkiler ve ekonomik iş birliği.",
+        "sources": [
+          "https://www.wam.ae/en/article/c3yo6m1-bahrain-egypt-sign-cooperation-agreements",
+          "https://sis.gov.eg/en/media-center/news/bahraini-crown-prince-egypt-plays-key-role-in-maintaining-regional-stability/",
+          "https://english.ahram.org.eg/UI/Front/Inner.aspx?NewsContentID=586761"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-072",
+    "city": "Riyad",
+    "date": "27 Aralık 2026",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-27",
+    "parties": "Suudi Arabistan–Umman | Faysal bin Ferhan–Bedr el-Buseydi",
+    "topic": "Ana görüşme — 27 Aralık 2026 (Riyad): Faysal bin Ferhan–Bedr el-Buseydi (Dışişleri Bakanı – Dışişleri Bakanı). İkili ilişkiler ve 4. Suudi Arabistan–Umman Koordinasyon Konseyi toplantısı.",
+    "kind": "İkili",
+    "source": "https://www.spa.gov.sa/en/N2766059",
+    "lat": 24.7136,
+    "lon": 46.6753,
+    "contacts": [
+      {
+        "date": "27 Aralık 2026",
+        "city": "Riyad",
+        "parties": "Faysal bin Ferhan–Bedr el-Buseydi",
+        "level": "Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "İkili ilişkiler ve 4. Suudi Arabistan–Umman Koordinasyon Konseyi toplantısı.",
+        "sources": [
+          "https://www.spa.gov.sa/en/N2766059",
+          "https://www.fm.gov.om/en/69639/",
+          "https://www.omanobserver.om/article/1201723/oman/oman-saudi-arabia-trade-exchange-hits-ro-247-billion"
+        ],
+        "main": true
+      }
+    ]
+  },
+  {
+    "id": "2026-12-21-073",
+    "city": "Zeralda",
+    "date": "27 Aralık 2026",
+    "start_date": "2026-12-27",
+    "end_date": "2026-12-27",
+    "parties": "Cezayir–Çad–Nijer | Abdülmecid Tebbun–Ahmed Kogri–Bakary Yaou Sangaré",
+    "topic": "Ana görüşme — 27 Aralık 2026 (Zeralda): Abdülmecid Tebbun–Ahmed Kogri–Bakary Yaou Sangaré (Devlet Başkanı – Dışişleri Bakanı – Dışişleri Bakanı). Sahel'de üçlü istişareler, Cezayir Bildirisi taslağı ve liderler düzeyinde toplantı hazırlıkları.",
+    "kind": "Çok taraflı",
+    "source": "https://eng.madar.mr/maghreb/algeria/algeria-tebboune-receives-chad-niger-foreign-ministers-draft-algiers-declaration-heads-of-state-meeting-20261227",
+    "lat": 36.714,
+    "lon": 2.842,
+    "contacts": [
+      {
+        "date": "27 Aralık 2026",
+        "city": "Zeralda",
+        "parties": "Abdülmecid Tebbun–Ahmed Kogri–Bakary Yaou Sangaré",
+        "level": "Devlet Başkanı – Dışişleri Bakanı – Dışişleri Bakanı",
+        "topic": "Sahel'de üçlü istişareler, Cezayir Bildirisi taslağı ve liderler düzeyinde toplantı hazırlıkları.",
+        "sources": [
+          "https://eng.madar.mr/maghreb/algeria/algeria-tebboune-receives-chad-niger-foreign-ministers-draft-algiers-declaration-heads-of-state-meeting-20261227",
+          "https://lespoirlibere.dz/2026/12/27/le-president-de-la-republique-recoit-les-ministres-des-affaires-etrangeres-du-tchad-et-du-niger/"
+        ],
+        "main": true
+      }
+    ]
+  }
+]
